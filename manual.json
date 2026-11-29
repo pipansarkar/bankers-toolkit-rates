@@ -8,11 +8,11 @@
   "rates": {
     "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
     "salary": {
-      "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
+      "_source": "12th Bipartite Settlement dated 08.03.2024 (workmen) and 9th Joint Note dated 08.03.2024 (officers), effective 01.11.2022. Pay scales, Special Allowance, HRA, Transport Allowance verified against the settlement text; officer figures against the Joint Note as reproduced by AIBOC/CFA.",
       "hraPercent": {
-        "Area I (major cities, pop. 50 lakh+)": 10.25,
-        "Area II (pop. 10-50 lakh / state capitals)": 9.25,
-        "Area III (other places)": 8.25
+        "Major A cities (officers 10%)": 10.0,
+        "Area I and Goa (officers 9%)": 9.0,
+        "Other places (officers 8%)": 8.0
       },
       "npsEmployeePercent": 10,
       "npsEmployerPercent": 14,
@@ -21,7 +21,8 @@
       "scales": [
         {
           "id": "clerk",
-          "name": "Clerk",
+          "name": "Clerk / CSA",
+          "type": "workman",
           "start": 24050,
           "segments": [
             [
@@ -49,11 +50,69 @@
               1
             ]
           ],
-          "specialAllowancePercent": 24.05
+          "specialAllowancePercent": 26.5,
+          "stagnation": [
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680,
+            2680
+          ],
+          "stagnationEveryYears": 2
+        },
+        {
+          "id": "sub",
+          "name": "Subordinate staff / Office Assistant",
+          "type": "workman",
+          "start": 19500,
+          "segments": [
+            [
+              665,
+              4
+            ],
+            [
+              830,
+              5
+            ],
+            [
+              990,
+              4
+            ],
+            [
+              1170,
+              3
+            ],
+            [
+              1345,
+              3
+            ]
+          ],
+          "specialAllowancePercent": 26.5,
+          "stagnation": [
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345,
+            1345
+          ],
+          "stagnationEveryYears": 2
         },
         {
           "id": "jmgs1",
           "name": "Officer JMGS-I",
+          "type": "officer",
           "start": 48480,
           "segments": [
             [
@@ -69,11 +128,21 @@
               7
             ]
           ],
-          "specialAllowancePercent": 10.25
+          "specialAllowancePercent": 26.5,
+          "stagnation": [
+            2680,
+            2680,
+            2980,
+            2980,
+            2980,
+            2980,
+            2980
+          ]
         },
         {
           "id": "mmgs2",
           "name": "Officer MMGS-II",
+          "type": "officer",
           "start": 64820,
           "segments": [
             [
@@ -85,11 +154,21 @@
               10
             ]
           ],
-          "specialAllowancePercent": 10.25
+          "specialAllowancePercent": 28.3,
+          "stagnation": [
+            2980,
+            2980,
+            2980,
+            2980,
+            2980,
+            2980,
+            2980
+          ]
         },
         {
           "id": "mmgs3",
           "name": "Officer MMGS-III",
+          "type": "officer",
           "start": 85920,
           "segments": [
             [
@@ -101,11 +180,22 @@
               2
             ]
           ],
-          "specialAllowancePercent": 16.75
+          "specialAllowancePercent": 28.3,
+          "stagnation": [
+            2980,
+            2980,
+            2980,
+            2980,
+            3360,
+            3360,
+            3360,
+            3360
+          ]
         },
         {
           "id": "smgs4",
           "name": "Officer SMGS-IV",
+          "type": "officer",
           "start": 102300,
           "segments": [
             [
@@ -117,11 +207,19 @@
               2
             ]
           ],
-          "specialAllowancePercent": 16.75
+          "specialAllowancePercent": 30.5,
+          "stagnation": [
+            3360,
+            3680,
+            3680,
+            3680,
+            3680
+          ]
         },
         {
           "id": "smgs5",
           "name": "Officer SMGS-V",
+          "type": "officer",
           "start": 120940,
           "segments": [
             [
@@ -133,9 +231,90 @@
               2
             ]
           ],
-          "specialAllowancePercent": 16.75
+          "specialAllowancePercent": 30.5,
+          "stagnation": [
+            4000,
+            4000,
+            4000,
+            4000
+          ]
+        },
+        {
+          "id": "tegs6",
+          "name": "Officer TEGS-VI",
+          "type": "officer",
+          "start": 140500,
+          "segments": [
+            [
+              4000,
+              4
+            ]
+          ],
+          "specialAllowancePercent": 31.5,
+          "stagnation": [
+            4000,
+            4000,
+            4340
+          ]
+        },
+        {
+          "id": "tegs7",
+          "name": "Officer TEGS-VII",
+          "type": "officer",
+          "start": 156500,
+          "segments": [
+            [
+              4340,
+              4
+            ]
+          ],
+          "specialAllowancePercent": 31.5,
+          "stagnation": [
+            4340,
+            4340,
+            4340
+          ]
         }
-      ]
+      ],
+      "hraWorkmenPercent": 10.25,
+      "transportAllowanceWorkmen": 850,
+      "saCountsForSuperannuation": false,
+      "_payNote": "'Pay' for DA = basic + stagnation + special pay + PQP + officiating + Special Allowance + Transport Allowance; for HRA and superannuation (pension, PF, NPS, gratuity) = basic + stagnation + special pay + PQP + officiating (no SA, no TA). Clauses 7, 15, 16, 38 of the settlement.",
+      "officiatingPercent": 15,
+      "pqp": {
+        "_source": "9th Joint Note point 7 (officers)",
+        "PQP-I": 1370,
+        "PQP-II": 3425,
+        "PQP-III": 5480
+      },
+      "officerCca": {
+        "_source": "9th Joint Note point 33-34",
+        "CCA (lower)": 1900,
+        "CCA (higher)": 2300,
+        "Location allowance (non-CCA areas)": 1200
+      },
+      "pli": {
+        "_source": "Performance Linked Incentive, 11th Bipartite Settlement (11.11.2020) / 8th Joint Note, continued under the 12th BPS. VERIFY your bank's circular for the year.",
+        "slabs": [
+          {
+            "minGrowth": 5,
+            "maxGrowth": 10,
+            "days": 5
+          },
+          {
+            "minGrowth": 10,
+            "maxGrowth": 15,
+            "days": 10
+          },
+          {
+            "minGrowth": 15,
+            "maxGrowth": null,
+            "days": 15
+          }
+        ],
+        "payBasis": "Basic + DA"
+      },
+      "overtimeNote": "Emoluments for overtime = Basic + stagnation + Special Pay + PQP + Special Allowance + Transport Allowance + DA thereon + HRA + FPP (settlement clause 24). The hourly rate rule follows your bank's existing circular."
     },
     "retirement": {
       "retirementAge": 60,
@@ -145,10 +324,44 @@
       "pensionPercentOfAvgPay": 50,
       "familyPensionPercent": 30,
       "maxCommutationFraction": 0.3333,
-      "_commutationNote": "Factor by age next birthday. Fill this table from your bank's Pension Regulations commutation table. VERIFY.",
+      "_commutationNote": "Commutation factor table for bank pensioners NOT verified. Enter the factor from your bank's table (age next birthday).",
       "defaultCommutationFactor": 9.81,
       "commutationFactors": {},
-      "_drNote": "DR for pensioners retired under 12th BPS. Not automated: VERIFY with IBA circular."
+      "_drNote": "DR for pensioners retired under 12th BPS. Not automated: VERIFY with IBA circular.",
+      "_gratuityNote": "Payment of Gratuity Act ceiling ₹20 lakh; bank service rules may pay more. Not verified for the 12th BPS.",
+      "pensionExGratiaFactors": {
+        "_source": "12th BPS clause 36 matrix (ex-gratia 01.11.2022 – 31.10.2027): (basic pension + DA/DR for Oct 2022) × factor, rounded to nearest ₹100.",
+        "factors": [
+          [
+            "01-01-1986 to 31-10-1992 (workmen) / 30-06-1993 (officers)",
+            0.17
+          ],
+          [
+            "01-11-1992 / 01-07-1993 to 31-03-1998",
+            0.15
+          ],
+          [
+            "01-04-1998 to 31-10-2002",
+            0.12
+          ],
+          [
+            "01-11-2002 to 31-10-2007",
+            0.07
+          ],
+          [
+            "01-11-2007 to 31-10-2012",
+            0.05
+          ],
+          [
+            "01-11-2012 to 31-10-2017",
+            0.03
+          ],
+          [
+            "01-11-2017 to 31-10-2022",
+            0.02
+          ]
+        ]
+      }
     },
     "deposits": {
       "tdsRatePercent": 10,
@@ -383,19 +596,26 @@
       ]
     },
     "leave": {
-      "_source": "Bipartite settlement / officers' service regulations. VERIFY.",
+      "_source": "12th BPS clause 26: PL encashment up to 255 days on retirement/death; sick leave 1 month per year of service, max 720 days.",
       "types": [
         "Privilege leave (PL)",
         "Sick leave (SL)",
         "Casual leave (CL)"
       ],
-      "plEncashmentMaxDays": 240,
-      "encashmentDivisor": 30
+      "plEncashmentMaxDays": 255,
+      "encashmentDivisor": 30,
+      "sickLeaveMaxDays": 720
     },
     "lfc": {
-      "_note": "VERIFY the current LFC block.",
-      "blockStart": "2024-01-01",
-      "blockEnd": "2027-12-31"
+      "_source": "12th BPS clause 28: 2-year block (any place, 2350 km one way non-subordinate / 2700 km subordinate) or 4-year block (4700 / 5400 km). Block dates depend on your option; set your block end in My Key Dates.",
+      "twoYearKm": {
+        "workman": 2350,
+        "subordinate": 2700
+      },
+      "fourYearKm": {
+        "workman": 4700,
+        "subordinate": 5400
+      }
     },
     "branchTargets": [
       "PMJJBY enrolments",
@@ -409,8 +629,8 @@
       "Recovery (NPA accounts)"
     ],
     "incomeTax": {
-      "_source": "Income-tax Act, 1961 as amended by Finance Act 2025 (FY 2025-26 slabs). VERIFY for the current financial year.",
-      "fy": "FY 2025-26 (VERIFY)",
+      "_source": "Slabs unchanged by Union Budget 2026 (FY 2026-27). New regime default.",
+      "fy": "FY 2026-27",
       "cessPercent": 4,
       "new": {
         "standardDeduction": 75000,
@@ -559,7 +779,51 @@
         }
       ]
     },
-    "defaultFoirPercent": 50
+    "defaultFoirPercent": 50,
+    "halting": {
+      "_source": "12th BPS clause 18 (workmen). Officers: Scale I-III ₹1800–2925, IV-V ₹2150–3375, VI-VII ₹2150–4050 per day by place (9th Joint Note).",
+      "places": [
+        "Population 12 lakh+ and Goa",
+        "Population 5 lakh+, state/UT capitals",
+        "Other places"
+      ],
+      "clerical": {
+        "halting": [
+          1500,
+          1350,
+          1000
+        ],
+        "lodging": [
+          3000,
+          2500,
+          2000
+        ]
+      },
+      "subordinate": {
+        "halting": [
+          1100,
+          900,
+          600
+        ],
+        "lodging": [
+          1500,
+          1250,
+          1000
+        ]
+      },
+      "boardingPercentWithHotel": 35
+    },
+    "staffLoans": {
+      "_source": "Income-tax perquisite on concessional loans: interest at SBI's lending rate for the same type of loan on 1 April of the year, minus interest charged, on the maximum monthly outstanding. Exempt if all such loans total ₹2 lakh or less, and for medical treatment loans. Enter SBI's 1 April rates.",
+      "exemptUpTo": 200000,
+      "sbiRates": {
+        "Housing loan": 8.5,
+        "Vehicle loan": 9.15,
+        "Personal loan": 11.45,
+        "Education loan": 10.15
+      },
+      "_sbiRatesNote": "Default SBI rates are placeholders - edit in manual.json each April."
+    }
   },
   "products": {
     "_note": "Informational product cards. Rates and limits differ by bank, so cards state rules, not bank-specific rates. VERIFY every card before release and keep 'source' and 'lastUpdated' current.",
