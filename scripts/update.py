@@ -61,26 +61,44 @@ notes: list[str] = []
 _contexts: dict[str, ssl.SSLContext] = {}
 
 
+def _aia_issuer(der: bytes) -> bytes | None:
+    """Download the issuer of a certificate from its AIA 'CA Issuers' URL."""
+    out = subprocess.run(['openssl', 'x509', '-inform', 'DER', '-noout', '-ext', 'authorityInfoAccess'],
+                         input=der, capture_output=True).stdout.decode()
+    m = re.search(r'CA Issuers - URI:(\S+)', out)
+    if not m:
+        return None
+    with urllib.request.urlopen(m.group(1), timeout=30) as r:
+        data = r.read()
+    if data.startswith(b'-----BEGIN'):
+        data = ssl.PEM_cert_to_DER_cert(data.decode())
+    return data
+
+
 def _issuer_context(host: str) -> ssl.SSLContext:
-    """Some government servers do not send their intermediate certificate.
-    Browsers fetch it from the URL inside the site certificate (AIA); do the
-    same, then verify the connection normally with that intermediate added."""
+    """Some government servers do not send their intermediate certificates.
+    Browsers fetch them from the URL inside each certificate (AIA); do the same,
+    walking up to 3 levels until the chain reaches a root this machine trusts.
+    The connection is then verified normally."""
     raw = ssl.create_default_context()
     raw.check_hostname = False
     raw.verify_mode = ssl.CERT_NONE  # only to read the site certificate; nothing is trusted from it
     with socket.create_connection((host, 443), timeout=30) as sock, raw.wrap_socket(sock, server_hostname=host) as tls:
-        leaf = tls.getpeercert(binary_form=True)
-    aia = subprocess.run(['openssl', 'x509', '-inform', 'DER', '-noout', '-ext', 'authorityInfoAccess'],
-                         input=leaf, capture_output=True, check=True).stdout.decode()
-    m = re.search(r'CA Issuers - URI:(\S+)', aia)
-    if not m:
-        raise ssl.SSLError(f'{host}: no issuer URL in certificate')
-    with urllib.request.urlopen(m.group(1), timeout=30) as r:
-        issuer = r.read()
-    pem = issuer.decode() if issuer.startswith(b'-----BEGIN') else ssl.DER_cert_to_PEM_cert(issuer)
-    ctx = ssl.create_default_context()
-    ctx.load_verify_locations(cadata=pem)  # intermediate must still chain to a system root
-    return ctx
+        cert = tls.getpeercert(binary_form=True)
+    pems: list[str] = []
+    for _ in range(3):
+        cert = _aia_issuer(cert)
+        if cert is None:
+            break
+        pems.append(ssl.DER_cert_to_PEM_cert(cert))
+        ctx = ssl.create_default_context()
+        ctx.load_verify_locations(cadata=''.join(pems))
+        try:
+            with socket.create_connection((host, 443), timeout=30) as sock, ctx.wrap_socket(sock, server_hostname=host):
+                return ctx
+        except ssl.SSLCertVerificationError:
+            continue
+    raise ssl.SSLError(f'{host}: could not build a trusted certificate chain')
 
 
 def fetch(url: str) -> str:
