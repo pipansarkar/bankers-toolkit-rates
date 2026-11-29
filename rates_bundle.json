@@ -1,7 +1,7 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-11-29T18:56",
+  "lastUpdated": "2026-11-29T19:00",
   "salary": {
    "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
    "daPercent": 31.33,
@@ -66,7 +66,10 @@
    "hraPercent": {
     "Area I (major cities, pop. 50 lakh+)": 10.25,
     "Area II (pop. 10-50 lakh / state capitals)": 9.25,
-    "Area III (other places)": 8.25
+    "Area III (other places)": 8.25,
+    "Major A cities (officers 10%)": 10.0,
+    "Area I and Goa (officers 9%)": 9.0,
+    "Other places (officers 8%)": 8.0
    },
    "npsEmployeePercent": 10,
    "npsEmployerPercent": 14,
@@ -75,7 +78,8 @@
    "scales": [
     {
      "id": "clerk",
-     "name": "Clerk",
+     "name": "Clerk / CSA",
+     "type": "workman",
      "start": 24050,
      "segments": [
       [
@@ -103,11 +107,69 @@
        1
       ]
      ],
-     "specialAllowancePercent": 24.05
+     "specialAllowancePercent": 26.5,
+     "stagnation": [
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680,
+      2680
+     ],
+     "stagnationEveryYears": 2
+    },
+    {
+     "id": "sub",
+     "name": "Subordinate staff / Office Assistant",
+     "type": "workman",
+     "start": 19500,
+     "segments": [
+      [
+       665,
+       4
+      ],
+      [
+       830,
+       5
+      ],
+      [
+       990,
+       4
+      ],
+      [
+       1170,
+       3
+      ],
+      [
+       1345,
+       3
+      ]
+     ],
+     "specialAllowancePercent": 26.5,
+     "stagnation": [
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345,
+      1345
+     ],
+     "stagnationEveryYears": 2
     },
     {
      "id": "jmgs1",
      "name": "Officer JMGS-I",
+     "type": "officer",
      "start": 48480,
      "segments": [
       [
@@ -123,11 +185,21 @@
        7
       ]
      ],
-     "specialAllowancePercent": 10.25
+     "specialAllowancePercent": 26.5,
+     "stagnation": [
+      2680,
+      2680,
+      2980,
+      2980,
+      2980,
+      2980,
+      2980
+     ]
     },
     {
      "id": "mmgs2",
      "name": "Officer MMGS-II",
+     "type": "officer",
      "start": 64820,
      "segments": [
       [
@@ -139,11 +211,21 @@
        10
       ]
      ],
-     "specialAllowancePercent": 10.25
+     "specialAllowancePercent": 28.3,
+     "stagnation": [
+      2980,
+      2980,
+      2980,
+      2980,
+      2980,
+      2980,
+      2980
+     ]
     },
     {
      "id": "mmgs3",
      "name": "Officer MMGS-III",
+     "type": "officer",
      "start": 85920,
      "segments": [
       [
@@ -155,11 +237,22 @@
        2
       ]
      ],
-     "specialAllowancePercent": 16.75
+     "specialAllowancePercent": 28.3,
+     "stagnation": [
+      2980,
+      2980,
+      2980,
+      2980,
+      3360,
+      3360,
+      3360,
+      3360
+     ]
     },
     {
      "id": "smgs4",
      "name": "Officer SMGS-IV",
+     "type": "officer",
      "start": 102300,
      "segments": [
       [
@@ -171,11 +264,19 @@
        2
       ]
      ],
-     "specialAllowancePercent": 16.75
+     "specialAllowancePercent": 30.5,
+     "stagnation": [
+      3360,
+      3680,
+      3680,
+      3680,
+      3680
+     ]
     },
     {
      "id": "smgs5",
      "name": "Officer SMGS-V",
+     "type": "officer",
      "start": 120940,
      "segments": [
       [
@@ -187,10 +288,87 @@
        2
       ]
      ],
-     "specialAllowancePercent": 16.75
+     "specialAllowancePercent": 30.5,
+     "stagnation": [
+      4000,
+      4000,
+      4000,
+      4000
+     ]
+    },
+    {
+     "id": "tegs6",
+     "name": "Officer TEGS-VI",
+     "type": "officer",
+     "start": 140500,
+     "segments": [
+      [
+       4000,
+       4
+      ]
+     ],
+     "specialAllowancePercent": 31.5,
+     "stagnation": [
+      4000,
+      4000,
+      4340
+     ]
+    },
+    {
+     "id": "tegs7",
+     "name": "Officer TEGS-VII",
+     "type": "officer",
+     "start": 156500,
+     "segments": [
+      [
+       4340,
+       4
+      ]
+     ],
+     "specialAllowancePercent": 31.5,
+     "stagnation": [
+      4340,
+      4340,
+      4340
+     ]
     }
    ],
-   "daNext": null
+   "daNext": null,
+   "hraWorkmenPercent": 10.25,
+   "transportAllowanceWorkmen": 850,
+   "saCountsForSuperannuation": false,
+   "officiatingPercent": 15,
+   "pqp": {
+    "PQP-I": 1370,
+    "PQP-II": 3425,
+    "PQP-III": 5480
+   },
+   "officerCca": {
+    "CCA (lower)": 1900,
+    "CCA (higher)": 2300,
+    "Location allowance (non-CCA areas)": 1200
+   },
+   "pli": {
+    "slabs": [
+     {
+      "minGrowth": 5,
+      "maxGrowth": 10,
+      "days": 5
+     },
+     {
+      "minGrowth": 10,
+      "maxGrowth": 15,
+      "days": 10
+     },
+     {
+      "minGrowth": 15,
+      "maxGrowth": null,
+      "days": 15
+     }
+    ],
+    "payBasis": "Basic + DA"
+   },
+   "overtimeNote": "Emoluments for overtime = Basic + stagnation + Special Pay + PQP + Special Allowance + Transport Allowance + DA thereon + HRA + FPP (settlement clause 24). The hourly rate rule follows your bank's existing circular."
   },
   "retirement": {
    "retirementAge": 60,
@@ -247,7 +425,39 @@
      "percent": 27.83
     }
    ],
-   "drPeriod": "Aug 2026 – Jan 2027"
+   "drPeriod": "Aug 2026 – Jan 2027",
+   "pensionExGratiaFactors": {
+    "factors": [
+     [
+      "01-01-1986 to 31-10-1992 (workmen) / 30-06-1993 (officers)",
+      0.17
+     ],
+     [
+      "01-11-1992 / 01-07-1993 to 31-03-1998",
+      0.15
+     ],
+     [
+      "01-04-1998 to 31-10-2002",
+      0.12
+     ],
+     [
+      "01-11-2002 to 31-10-2007",
+      0.07
+     ],
+     [
+      "01-11-2007 to 31-10-2012",
+      0.05
+     ],
+     [
+      "01-11-2012 to 31-10-2017",
+      0.03
+     ],
+     [
+      "01-11-2017 to 31-10-2022",
+      0.02
+     ]
+    ]
+   }
   },
   "deposits": {
    "tdsRatePercent": 10,
@@ -504,13 +714,22 @@
     "Sick leave (SL)",
     "Casual leave (CL)"
    ],
-   "plEncashmentMaxDays": 240,
-   "encashmentDivisor": 30
+   "plEncashmentMaxDays": 255,
+   "encashmentDivisor": 30,
+   "sickLeaveMaxDays": 720
   },
   "lfc": {
    "_note": "VERIFY the current LFC block.",
    "blockStart": "2024-01-01",
-   "blockEnd": "2027-12-31"
+   "blockEnd": "2027-12-31",
+   "twoYearKm": {
+    "workman": 2350,
+    "subordinate": 2700
+   },
+   "fourYearKm": {
+    "workman": 4700,
+    "subordinate": 5400
+   }
   },
   "branchTargets": [
    "PMJJBY enrolments",
@@ -525,7 +744,7 @@
   ],
   "incomeTax": {
    "_source": "Income-tax Act, 1961 as amended by Finance Act 2025 (FY 2025-26 slabs). VERIFY for the current financial year.",
-   "fy": "FY 2025-26 (VERIFY)",
+   "fy": "FY 2026-27",
    "cessPercent": 4,
    "new": {
     "standardDeduction": 75000,
@@ -3567,6 +3786,47 @@
       "Christmas"
      ]
     ]
+   }
+  },
+  "halting": {
+   "places": [
+    "Population 12 lakh+ and Goa",
+    "Population 5 lakh+, state/UT capitals",
+    "Other places"
+   ],
+   "clerical": {
+    "halting": [
+     1500,
+     1350,
+     1000
+    ],
+    "lodging": [
+     3000,
+     2500,
+     2000
+    ]
+   },
+   "subordinate": {
+    "halting": [
+     1100,
+     900,
+     600
+    ],
+    "lodging": [
+     1500,
+     1250,
+     1000
+    ]
+   },
+   "boardingPercentWithHotel": 35
+  },
+  "staffLoans": {
+   "exemptUpTo": 200000,
+   "sbiRates": {
+    "Housing loan": 8.5,
+    "Vehicle loan": 9.15,
+    "Personal loan": 11.45,
+    "Education loan": 10.15
    }
   }
  },
