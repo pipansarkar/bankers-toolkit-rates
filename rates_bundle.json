@@ -1,0 +1,1168 @@
+{
+ "rates": {
+  "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
+  "lastUpdated": "2026-11-29",
+  "salary": {
+   "_source": "12th Bipartite Settlement / Joint Note dated 08.03.2024 (effective 01.11.2022). VERIFY.",
+   "daPercent": 15.97,
+   "daPeriod": "VERIFY - enter current quarter",
+   "daHistory": [
+    {
+     "period": "VERIFY - add quarterly DA history from IBA circulars",
+     "percent": 15.97
+    }
+   ],
+   "hraPercent": {
+    "Area I (major cities, pop. 50 lakh+)": 10.25,
+    "Area II (pop. 10-50 lakh / state capitals)": 9.25,
+    "Area III (other places)": 8.25
+   },
+   "npsEmployeePercent": 10,
+   "npsEmployerPercent": 14,
+   "pfPercent": 10,
+   "defaultProfessionalTax": 200,
+   "scales": [
+    {
+     "id": "clerk",
+     "name": "Clerk",
+     "start": 24050,
+     "segments": [
+      [
+       1340,
+       3
+      ],
+      [
+       1650,
+       3
+      ],
+      [
+       2000,
+       4
+      ],
+      [
+       2340,
+       7
+      ],
+      [
+       4400,
+       1
+      ],
+      [
+       2680,
+       1
+      ]
+     ],
+     "specialAllowancePercent": 24.05
+    },
+    {
+     "id": "jmgs1",
+     "name": "Officer JMGS-I",
+     "start": 48480,
+     "segments": [
+      [
+       2000,
+       7
+      ],
+      [
+       2340,
+       2
+      ],
+      [
+       2680,
+       7
+      ]
+     ],
+     "specialAllowancePercent": 10.25
+    },
+    {
+     "id": "mmgs2",
+     "name": "Officer MMGS-II",
+     "start": 64820,
+     "segments": [
+      [
+       2340,
+       1
+      ],
+      [
+       2680,
+       10
+      ]
+     ],
+     "specialAllowancePercent": 10.25
+    },
+    {
+     "id": "mmgs3",
+     "name": "Officer MMGS-III",
+     "start": 85920,
+     "segments": [
+      [
+       2680,
+       5
+      ],
+      [
+       2980,
+       2
+      ]
+     ],
+     "specialAllowancePercent": 16.75
+    },
+    {
+     "id": "smgs4",
+     "name": "Officer SMGS-IV",
+     "start": 102300,
+     "segments": [
+      [
+       2980,
+       4
+      ],
+      [
+       3360,
+       2
+      ]
+     ],
+     "specialAllowancePercent": 16.75
+    },
+    {
+     "id": "smgs5",
+     "name": "Officer SMGS-V",
+     "start": 120940,
+     "segments": [
+      [
+       3360,
+       2
+      ],
+      [
+       3680,
+       2
+      ]
+     ],
+     "specialAllowancePercent": 16.75
+    }
+   ]
+  },
+  "retirement": {
+   "retirementAge": 60,
+   "gratuityCap": 2000000,
+   "pensionQualifyingYearsForFull": 33,
+   "pensionMinQualifyingYears": 10,
+   "pensionPercentOfAvgPay": 50,
+   "familyPensionPercent": 30,
+   "maxCommutationFraction": 0.3333,
+   "drPercent": 15.97,
+   "_commutationNote": "Factor by age next birthday. Fill this table from your bank's Pension Regulations commutation table. VERIFY.",
+   "defaultCommutationFactor": 9.81,
+   "commutationFactors": {}
+  },
+  "deposits": {
+   "tdsRatePercent": 10,
+   "tdsRateNoPanPercent": 20,
+   "tdsThresholdGeneral": 50000,
+   "tdsThresholdSenior": 100000,
+   "defaultFdRate": 6.75,
+   "seniorExtraPercent": 0.5
+  },
+  "postOffice": {
+   "_source": "Ministry of Finance small savings rates. VERIFY each quarter.",
+   "period": "VERIFY - current quarter",
+   "schemes": {
+    "td1": {
+     "name": "Post Office TD - 1 year",
+     "rate": 6.9,
+     "years": 1
+    },
+    "td2": {
+     "name": "Post Office TD - 2 years",
+     "rate": 7.0,
+     "years": 2
+    },
+    "td3": {
+     "name": "Post Office TD - 3 years",
+     "rate": 7.1,
+     "years": 3
+    },
+    "td5": {
+     "name": "Post Office TD - 5 years",
+     "rate": 7.5,
+     "years": 5
+    },
+    "rd": {
+     "name": "Post Office RD (5 years)",
+     "rate": 6.7,
+     "years": 5
+    },
+    "mis": {
+     "name": "Monthly Income Scheme (MIS)",
+     "rate": 7.4,
+     "years": 5,
+     "maxSingle": 900000,
+     "maxJoint": 1500000
+    },
+    "scss": {
+     "name": "Senior Citizen Savings Scheme (SCSS)",
+     "rate": 8.2,
+     "years": 5,
+     "max": 3000000
+    },
+    "ppf": {
+     "name": "Public Provident Fund (PPF)",
+     "rate": 7.1,
+     "years": 15,
+     "minYearly": 500,
+     "maxYearly": 150000
+    },
+    "ssy": {
+     "name": "Sukanya Samriddhi Yojana (SSY)",
+     "rate": 8.2,
+     "depositYears": 15,
+     "years": 21,
+     "minYearly": 250,
+     "maxYearly": 150000
+    },
+    "nsc": {
+     "name": "National Savings Certificate (NSC)",
+     "rate": 7.7,
+     "years": 5
+    },
+    "kvp": {
+     "name": "Kisan Vikas Patra (KVP)",
+     "rate": 7.5,
+     "maturityMonths": 115
+    }
+   }
+  },
+  "goldLoan": {
+   "_source": "RBI (Lending Against Gold and Silver Collateral) Directions, 2025. VERIFY effective date and your bank's policy.",
+   "ltvTiers": [
+    {
+     "upTo": 250000,
+     "ltvPercent": 85
+    },
+    {
+     "upTo": 500000,
+     "ltvPercent": 80
+    },
+    {
+     "upTo": null,
+     "ltvPercent": 75
+    }
+   ],
+   "defaultRate22k": 9000,
+   "defaultInterestRate": 9.5
+  },
+  "denominations": [
+   500,
+   200,
+   100,
+   50,
+   20,
+   10,
+   5,
+   2,
+   1
+  ],
+  "npa": {
+   "_source": "RBI Master Circular - IRAC norms. VERIFY for your bank / RRB.",
+   "standardProvisionPercent": {
+    "General": 0.4,
+    "Agriculture / SME": 0.25,
+    "Commercial real estate": 1.0,
+    "CRE - residential housing": 0.75,
+    "Housing loans (teaser rate)": 2.0
+   },
+   "substandardMonths": 12,
+   "substandardPercent": 15,
+   "substandardUnsecuredPercent": 25,
+   "doubtful": [
+    {
+     "name": "Doubtful D1",
+     "upToMonths": 24,
+     "securedPercent": 25
+    },
+    {
+     "name": "Doubtful D2",
+     "upToMonths": 60,
+     "securedPercent": 40
+    },
+    {
+     "name": "Doubtful D3",
+     "upToMonths": null,
+     "securedPercent": 100
+    }
+   ],
+   "doubtfulUnsecuredPercent": 100,
+   "smaBuckets": [
+    {
+     "name": "SMA-0",
+     "upTo": 30
+    },
+    {
+     "name": "SMA-1",
+     "upTo": 60
+    },
+    {
+     "name": "SMA-2",
+     "upTo": 90
+    }
+   ],
+   "npaAfterDays": 90
+  },
+  "pmegp": {
+   "_source": "KVIC PMEGP guidelines. VERIFY current rates and limits.",
+   "maxProjectCost": {
+    "Manufacturing": 5000000,
+    "Service / business": 2000000
+   },
+   "categories": {
+    "General": {
+     "ownPercent": 10,
+     "subsidyUrban": 15,
+     "subsidyRural": 25
+    },
+    "Special (SC/ST/OBC/Minority/Women/Ex-servicemen/PH/NER/Hill/Border/Transgender)": {
+     "ownPercent": 5,
+     "subsidyUrban": 25,
+     "subsidyRural": 35
+    }
+   }
+  },
+  "tat": {
+   "_source": "RBI circular on harmonisation of TAT and customer compensation for failed transactions (20.09.2019). VERIFY.",
+   "compensationPerDay": 100,
+   "cases": [
+    {
+     "name": "ATM / micro-ATM: account debited, cash not dispensed",
+     "days": 5
+    },
+    {
+     "name": "Card-to-card transfer: debited, beneficiary not credited",
+     "days": 1
+    },
+    {
+     "name": "POS / card payment: debited, merchant not credited",
+     "days": 5
+    },
+    {
+     "name": "Online card payment (card not present): debited, merchant not credited",
+     "days": 5
+    },
+    {
+     "name": "IMPS: debited, beneficiary not credited",
+     "days": 1
+    },
+    {
+     "name": "UPI: debited, beneficiary not credited",
+     "days": 1
+    },
+    {
+     "name": "UPI merchant payment: debited, merchant not credited",
+     "days": 5
+    },
+    {
+     "name": "AEPS: debited, cash not dispensed",
+     "days": 5
+    },
+    {
+     "name": "AEPS: debited, beneficiary not credited",
+     "days": 1
+    },
+    {
+     "name": "NACH / APBS: delay in credit to beneficiary",
+     "days": 1
+    }
+   ],
+   "fraudLiability": {
+    "_source": "RBI circular on customer liability in unauthorised electronic banking transactions (06.07.2017). VERIFY.",
+    "zeroWithinWorkingDays": 3,
+    "limitedWithinWorkingDays": 7,
+    "limits": {
+     "BSBD account": 5000,
+     "Other SB accounts, prepaid cards, credit cards up to ₹5 lakh limit": 10000,
+     "Current / CC / OD accounts, credit cards above ₹5 lakh limit": 25000
+    }
+   }
+  },
+  "noteRefund": {
+   "_source": "RBI (Note Refund) Rules, 2009 as amended. VERIFY. The 2018 amendment also gives minimum areas in sq cm for Mahatma Gandhi (New) series notes.",
+   "smallMaxDenomination": 20,
+   "smallFullAbovePercent": 50,
+   "largeFullAbovePercent": 65,
+   "largeHalfAbovePercent": 40,
+   "denominations": [
+    500,
+    200,
+    100,
+    50,
+    20,
+    10,
+    5,
+    2,
+    1
+   ]
+  },
+  "leave": {
+   "_source": "Bipartite settlement / officers' service regulations. VERIFY.",
+   "types": [
+    "Privilege leave (PL)",
+    "Sick leave (SL)",
+    "Casual leave (CL)"
+   ],
+   "plEncashmentMaxDays": 240,
+   "encashmentDivisor": 30
+  },
+  "lfc": {
+   "_note": "VERIFY the current LFC block.",
+   "blockStart": "2024-01-01",
+   "blockEnd": "2027-12-31"
+  },
+  "branchTargets": [
+   "PMJJBY enrolments",
+   "PMSBY enrolments",
+   "APY enrolments",
+   "New savings accounts (CASA)",
+   "New current accounts",
+   "KCC (new / renewal)",
+   "MUDRA loans",
+   "Gold loans",
+   "Recovery (NPA accounts)"
+  ],
+  "incomeTax": {
+   "_source": "Income-tax Act, 1961 as amended by Finance Act 2025 (FY 2025-26 slabs). VERIFY for the current financial year.",
+   "fy": "FY 2025-26 (VERIFY)",
+   "cessPercent": 4,
+   "new": {
+    "standardDeduction": 75000,
+    "slabs": [
+     [
+      400000,
+      0
+     ],
+     [
+      800000,
+      5
+     ],
+     [
+      1200000,
+      10
+     ],
+     [
+      1600000,
+      15
+     ],
+     [
+      2000000,
+      20
+     ],
+     [
+      2400000,
+      25
+     ],
+     [
+      null,
+      30
+     ]
+    ],
+    "rebateIncomeLimit": 1200000,
+    "rebateMax": 60000,
+    "employerNpsPercent": 14,
+    "surcharge": [
+     [
+      5000000,
+      10
+     ],
+     [
+      10000000,
+      15
+     ],
+     [
+      20000000,
+      25
+     ]
+    ]
+   },
+   "old": {
+    "standardDeduction": 50000,
+    "slabs": {
+     "below60": [
+      [
+       250000,
+       0
+      ],
+      [
+       500000,
+       5
+      ],
+      [
+       1000000,
+       20
+      ],
+      [
+       null,
+       30
+      ]
+     ],
+     "60to80": [
+      [
+       300000,
+       0
+      ],
+      [
+       500000,
+       5
+      ],
+      [
+       1000000,
+       20
+      ],
+      [
+       null,
+       30
+      ]
+     ],
+     "80plus": [
+      [
+       500000,
+       0
+      ],
+      [
+       1000000,
+       20
+      ],
+      [
+       null,
+       30
+      ]
+     ]
+    },
+    "rebateIncomeLimit": 500000,
+    "rebateMax": 12500,
+    "limit80C": 150000,
+    "limit80CCD1B": 50000,
+    "limit24b": 200000,
+    "employerNpsPercent": 10,
+    "surcharge": [
+     [
+      5000000,
+      10
+     ],
+     [
+      10000000,
+      15
+     ],
+     [
+      20000000,
+      25
+     ],
+     [
+      50000000,
+      37
+     ]
+    ]
+   }
+  },
+  "housingLtv": {
+   "_source": "RBI housing loan LTV norms. VERIFY.",
+   "tiers": [
+    {
+     "upTo": 3000000,
+     "ltvPercent": 90
+    },
+    {
+     "upTo": 7500000,
+     "ltvPercent": 80
+    },
+    {
+     "upTo": null,
+     "ltvPercent": 75
+    }
+   ]
+  },
+  "defaultFoirPercent": 50
+ },
+ "products": {
+  "_note": "Informational product cards. Rates and limits differ by bank, so cards state rules, not bank-specific rates. VERIFY every card before release and keep 'source' and 'lastUpdated' current.",
+  "products": [
+   {
+    "id": "sb",
+    "category": "Deposits",
+    "title": "Savings Bank Account",
+    "what": "A basic deposit account for keeping money safely and earning interest, calculated on the daily balance. Comes with a passbook, debit card, UPI and net banking.",
+    "who": [
+     "Any resident individual, including minors through a guardian",
+     "Joint accounts allowed",
+     "Zero-balance BSBD / PMJDY variant for those who want no minimum balance"
+    ],
+    "documents": [
+     "Aadhaar (or other officially valid document)",
+     "PAN or Form 60",
+     "Recent passport-size photograph",
+     "Mobile number for OTP and alerts"
+    ],
+    "calculator": null,
+    "process": [
+     "Fill the account opening form / KYC",
+     "Submit OVD and PAN or Form 60",
+     "Complete Aadhaar e-KYC or in-person verification",
+     "Add a nominee",
+     "Receive account number, passbook and debit card"
+    ],
+    "faqs": [
+     {
+      "q": "How is interest calculated?",
+      "a": "On the daily closing balance, usually credited quarterly. The rate depends on the bank."
+     },
+     {
+      "q": "Is there a minimum balance?",
+      "a": "It depends on the account variant. BSBD / PMJDY accounts have no minimum balance."
+     }
+    ],
+    "source": "RBI Master Direction - KYC, 2016 (as amended)",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "fd",
+    "category": "Deposits",
+    "title": "Fixed Deposit (FD)",
+    "what": "A lump sum kept for a fixed period at a fixed rate. Interest is either paid out regularly or added back and paid at maturity (cumulative). Senior citizens usually get a higher rate.",
+    "who": [
+     "Individuals, joint holders, HUFs, firms, companies, trusts",
+     "Senior citizens (60+) get an additional rate as per bank policy"
+    ],
+    "documents": [
+     "Existing KYC-compliant account (or full KYC documents)",
+     "PAN (otherwise TDS at 20%)",
+     "Form 15G / 15H if income is below the taxable limit",
+     "Nominee details"
+    ],
+    "calculator": "fd",
+    "process": [
+     "Choose amount, tenure and payout option",
+     "Fill the FD form or open through net / mobile banking",
+     "Add a nominee",
+     "Receive the FD receipt / advice"
+    ],
+    "faqs": [
+     {
+      "q": "When is TDS deducted?",
+      "a": "When total FD/RD interest at the bank in a financial year exceeds ₹50,000 (₹1,00,000 for senior citizens). Submit 15G/15H to avoid TDS if eligible."
+     },
+     {
+      "q": "Can I break the FD early?",
+      "a": "Usually yes, with a penalty on the rate. Tax-saver FDs have a 5-year lock-in."
+     },
+     {
+      "q": "Can I take a loan against my FD?",
+      "a": "Yes. Most banks lend up to about 90% of the deposit value."
+     }
+    ],
+    "source": "Income Tax Act s.194A (thresholds as amended by Finance Act 2025)",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "rd",
+    "category": "Deposits",
+    "title": "Recurring Deposit (RD)",
+    "what": "A fixed amount saved every month for a chosen period. Interest is compounded quarterly and the total is paid at maturity. A good way to build savings habitually.",
+    "who": [
+     "Any individual with a savings account",
+     "Minors through guardian"
+    ],
+    "documents": [
+     "KYC-compliant savings account",
+     "PAN",
+     "Standing instruction for monthly debit (optional)"
+    ],
+    "calculator": "rd",
+    "process": [
+     "Choose monthly amount and tenure",
+     "Open at branch or through net / mobile banking",
+     "Set up auto-debit",
+     "Collect maturity amount at the end"
+    ],
+    "faqs": [
+     {
+      "q": "What if I miss an instalment?",
+      "a": "Most banks charge a small penalty for delayed instalments. Several missed instalments may lead to closure."
+     },
+     {
+      "q": "Is TDS applicable on RD?",
+      "a": "Yes, same thresholds as FD."
+     }
+    ],
+    "source": "Bank deposit policy",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "home",
+    "category": "Loans",
+    "title": "Home Loan",
+    "what": "A long-term loan to buy, build, or extend a house or flat, repaid through monthly EMIs for up to 30 years. Interest is usually floating and linked to an external benchmark (such as repo).",
+    "who": [
+     "Salaried, self-employed, professionals and NRIs",
+     "Age generally 18-70 at loan maturity (bank policy)",
+     "Stable income with acceptable credit score"
+    ],
+    "documents": [
+     "KYC: Aadhaar, PAN, photograph",
+     "Income: last 3-6 months salary slips + Form 16, or 2-3 years ITR for self-employed",
+     "Last 6 months bank statements",
+     "Property papers: sale agreement, title deeds, approved plan, NOC",
+     "Cost estimate (for construction)"
+    ],
+    "calculator": "emi",
+    "process": [
+     "Check eligibility (income, existing EMIs, age)",
+     "Submit application with documents",
+     "Bank does credit appraisal, legal and technical verification of the property",
+     "Sanction letter issued",
+     "Execute loan documents and mortgage",
+     "Disbursement to seller / builder or in stages"
+    ],
+    "faqs": [
+     {
+      "q": "How much loan can I get?",
+      "a": "It depends on income (EMIs usually capped at 50-60% of net income) and property value (LTV up to 90% for smaller loans, as per RBI norms)."
+     },
+     {
+      "q": "Are there tax benefits?",
+      "a": "Under the old tax regime: principal under 80C and interest under section 24(b), within limits."
+     },
+     {
+      "q": "Is there a prepayment penalty?",
+      "a": "No prepayment penalty on floating-rate home loans to individuals, as per RBI."
+     }
+    ],
+    "source": "RBI circulars on housing finance and floating-rate loans",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "gold",
+    "category": "Loans",
+    "title": "Gold Loan",
+    "what": "A quick loan against gold jewellery or coins. The bank values the gold and lends a percentage of its value (LTV). Repayment can be by EMI or as a bullet payment at the end.",
+    "who": [
+     "Any individual who owns the gold",
+     "Farmers (agri gold loan) and small businesses (per bank policy)"
+    ],
+    "documents": [
+     "KYC: Aadhaar, PAN, photograph",
+     "Gold ornaments / coins",
+     "Declaration of ownership of gold"
+    ],
+    "calculator": "gold",
+    "process": [
+     "Bring gold to the branch",
+     "Gold is tested and valued by the bank's appraiser",
+     "Loan amount fixed as per LTV",
+     "Sign loan documents",
+     "Same-day disbursement in most cases"
+    ],
+    "faqs": [
+     {
+      "q": "How much can I get?",
+      "a": "A percentage of the gold value. Under RBI's 2025 directions the maximum LTV is tiered by loan size. Use the Gold Loan calculator."
+     },
+     {
+      "q": "What if I don't repay?",
+      "a": "After due notice the bank may auction the gold as per RBI rules. Any surplus is returned to you."
+     }
+    ],
+    "source": "RBI (Lending Against Gold and Silver Collateral) Directions, 2025",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "personal",
+    "category": "Loans",
+    "title": "Personal Loan",
+    "what": "An unsecured loan for any personal need such as a wedding, travel, medical bills or education. No collateral needed. Repaid in EMIs, usually within 1-5 years.",
+    "who": [
+     "Salaried employees with stable income (some banks also lend to pensioners and self-employed)",
+     "Good credit score",
+     "Minimum net monthly income as per bank policy"
+    ],
+    "documents": [
+     "KYC: Aadhaar, PAN, photograph",
+     "Last 3 months salary slips",
+     "Last 6 months bank statements",
+     "Form 16 / ITR"
+    ],
+    "calculator": "emi",
+    "process": [
+     "Check eligibility",
+     "Apply at branch or online",
+     "Credit check and income verification",
+     "Sanction and documentation",
+     "Disbursement to account"
+    ],
+    "faqs": [
+     {
+      "q": "Why is the rate higher than a home loan?",
+      "a": "Because it is unsecured. There is no collateral for the bank."
+     },
+     {
+      "q": "Can I prepay?",
+      "a": "Usually yes. Check the bank's prepayment charges."
+     }
+    ],
+    "source": "Bank lending policy",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "kcc",
+    "category": "Agriculture",
+    "title": "Kisan Credit Card (KCC)",
+    "what": "A revolving credit limit for farmers to meet crop cultivation, post-harvest, farm maintenance and allied activity needs. Prompt repayment earns interest subvention, which brings down the effective rate.",
+    "who": [
+     "Owner cultivators, tenant farmers, oral lessees and sharecroppers",
+     "SHGs / JLGs of farmers",
+     "Farmers in animal husbandry and fisheries"
+    ],
+    "documents": [
+     "KYC: Aadhaar, photograph",
+     "Land records (khatian / patta / ROR) or tenancy proof",
+     "Cropping pattern / sowing certificate",
+     "No-dues from other banks (where required)"
+    ],
+    "calculator": "emi",
+    "process": [
+     "Apply at branch with land and KYC documents",
+     "Bank fixes the limit based on scale of finance and land holding",
+     "Sanction and issue of KCC / RuPay card",
+     "Withdraw as needed; repay after harvest",
+     "Annual review and renewal"
+    ],
+    "faqs": [
+     {
+      "q": "What is interest subvention?",
+      "a": "Under the Modified Interest Subvention Scheme, short-term crop loans are given at 7% with an extra 3% prompt repayment incentive, so the effective rate is 4% up to the eligible limit (₹3 lakh; an increase to ₹5 lakh was announced in Budget 2025-26 - verify current limit)."
+     },
+     {
+      "q": "Is collateral needed?",
+      "a": "Not for limits up to the RBI collateral-free ceiling (₹2 lakh as of 2025 - verify)."
+     }
+    ],
+    "source": "RBI Master Circular - KCC; MISS guidelines (Dept. of Agriculture)",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "mudra",
+    "category": "MSME",
+    "title": "PM MUDRA Yojana",
+    "what": "Collateral-free loans for non-farm micro and small businesses in manufacturing, trading, services and allied activities.",
+    "who": [
+     "Individuals, proprietors, partnerships and small businesses in non-farm income-generating activity",
+     "Not for defaulters"
+    ],
+    "documents": [
+     "KYC of applicant / partners",
+     "Business proof (Udyam registration, shop licence etc.)",
+     "Quotation of machinery / items to be purchased",
+     "Project report or business plan (for Kishore / Tarun)",
+     "Bank statements and ITR (if available)"
+    ],
+    "calculator": "emi",
+    "process": [
+     "Apply at branch or on Udyamimitra / JanSamarth portal",
+     "Bank appraises the business proposal",
+     "Sanction and documentation",
+     "Disbursement (term loan and / or working capital)",
+     "MUDRA card for working capital (optional)"
+    ],
+    "faqs": [
+     {
+      "q": "What are the categories?",
+      "a": "Shishu: up to ₹50,000. Kishore: ₹50,000 to ₹5 lakh. Tarun: ₹5 lakh to ₹10 lakh. Tarun Plus: ₹10 lakh to ₹20 lakh (for those who repaid an earlier Tarun loan)."
+     },
+     {
+      "q": "Is collateral required?",
+      "a": "No. Loans are covered under the Credit Guarantee Fund for Micro Units (CGFMU)."
+     }
+    ],
+    "source": "mudra.org.in; Union Budget 2024-25 (Tarun Plus)",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "pmjjby_pmsby",
+    "category": "Govt Schemes",
+    "title": "PMJJBY & PMSBY (Insurance)",
+    "what": "Two low-cost government insurance schemes, renewed every year by auto-debit from a savings account. PMJJBY gives life cover. PMSBY gives accidental death and disability cover.",
+    "who": [
+     "PMJJBY: age 18-50 with a savings account (cover continues to 55)",
+     "PMSBY: age 18-70 with a savings account"
+    ],
+    "documents": [
+     "Savings account with Aadhaar seeding",
+     "Enrolment / consent-cum-declaration form",
+     "Nominee details"
+    ],
+    "calculator": null,
+    "process": [
+     "Fill the enrolment form at branch or via net / mobile banking",
+     "Give consent for auto-debit",
+     "Premium debited every year (cover period 1 June - 31 May)"
+    ],
+    "faqs": [
+     {
+      "q": "What is the premium and cover?",
+      "a": "PMJJBY: ₹436 a year for ₹2 lakh life cover. PMSBY: ₹20 a year for ₹2 lakh on accidental death or total disability, ₹1 lakh on partial disability."
+     },
+     {
+      "q": "How is a claim made?",
+      "a": "The nominee submits the claim form with death certificate (and FIR / post-mortem for accidents) at the branch."
+     }
+    ],
+    "source": "jansuraksha.gov.in",
+    "lastUpdated": "2026-11-29"
+   },
+   {
+    "id": "apy",
+    "category": "Govt Schemes",
+    "title": "Atal Pension Yojana (APY)",
+    "what": "A government-backed pension scheme for unorganised sector workers. Pay a small monthly contribution until age 60, then get a guaranteed pension of ₹1,000 to ₹5,000 a month.",
+    "who": [
+     "Indian citizens aged 18-40 with a savings account",
+     "Not open to income-tax payers (from 1 October 2022)"
+    ],
+    "documents": [
+     "Savings account with Aadhaar and mobile linked",
+     "APY registration form",
+     "Nominee / spouse details"
+    ],
+    "calculator": null,
+    "process": [
+     "Choose pension amount (₹1,000-₹5,000)",
+     "Contribution fixed by joining age",
+     "Submit form at branch or online",
+     "Contribution auto-debited monthly / quarterly / half-yearly"
+    ],
+    "faqs": [
+     {
+      "q": "What happens after the subscriber dies?",
+      "a": "The spouse gets the same pension. After both, the nominee gets the accumulated corpus."
+     },
+     {
+      "q": "Can I exit early?",
+      "a": "Voluntary exit before 60 is allowed with conditions; you get back contributions with net returns."
+     }
+    ],
+    "source": "PFRDA - APY scheme details",
+    "lastUpdated": "2026-11-29"
+   }
+  ]
+ },
+ "limits": {
+  "_note": "Quick-reference rules for counter and desk staff. Each item cites its source. VERIFY every item against the latest circular before release, and update 'lastUpdated'.",
+  "lastUpdated": "2026-11-29",
+  "items": [
+   {
+    "category": "Cash & PAN",
+    "title": "PAN for cash deposit",
+    "value": "Above ₹50,000 in a day",
+    "detail": "PAN (or Form 60 if the person has no PAN) is required for cash deposits of more than ₹50,000 in a single day.",
+    "source": "Income Tax Rules, Rule 114B"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "PAN for FD / time deposit",
+    "value": "Above ₹50,000 at a time, or ₹5 lakh in a year",
+    "detail": "PAN or Form 60 is required for a time deposit of more than ₹50,000, or aggregate time deposits of more than ₹5 lakh in a financial year.",
+    "source": "Income Tax Rules, Rule 114B"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "PAN for DD / pay order / banker's cheque in cash",
+    "value": "Above ₹50,000 in a day",
+    "detail": "Cash payment for bank drafts, pay orders or banker's cheques of more than ₹50,000 in a day needs PAN or Form 60.",
+    "source": "Income Tax Rules, Rule 114B"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "DD / PO of ₹50,000 and above",
+    "value": "Only by debit to account",
+    "detail": "Demand drafts, pay orders and banker's cheques of ₹50,000 and above should be issued only by debit to the customer's account or against cheques, not against cash.",
+    "source": "RBI Master Direction - KYC, 2016"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "PAN / Aadhaar for large yearly cash",
+    "value": "₹20 lakh or more in a year",
+    "detail": "Cash deposits or cash withdrawals aggregating ₹20 lakh or more in a financial year in one or more accounts need PAN (or Aadhaar).",
+    "source": "Income Tax Rules, Rule 114BA"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "TDS on cash withdrawal (194N)",
+    "value": "2% above ₹1 crore a year",
+    "detail": "2% TDS on cash withdrawals above ₹1 crore in a financial year (₹3 crore for co-operative societies). For those who have not filed ITR for the last 3 years: 2% above ₹20 lakh and 5% above ₹1 crore.",
+    "source": "Income Tax Act, section 194N"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "Cash receipt limit (269ST)",
+    "value": "Below ₹2 lakh",
+    "detail": "A person may not receive ₹2 lakh or more in cash from one person in a day, for one transaction or one event. Receipts by banks are exempt, but customers often ask about it.",
+    "source": "Income Tax Act, section 269ST"
+   },
+   {
+    "category": "Cash & PAN",
+    "title": "Legal tender limit for coins",
+    "value": "₹1 and above: up to ₹1,000",
+    "detail": "Coins of ₹1 and above are legal tender for any sum up to ₹1,000. Bank branches should still accept coins at the counter for deposit or exchange.",
+    "source": "Coinage Act, 2011; RBI circulars on coin acceptance"
+   },
+   {
+    "category": "Reporting (PMLA)",
+    "title": "Cash Transaction Report (CTR)",
+    "value": "₹10 lakh and above",
+    "detail": "Cash transactions of ₹10 lakh and above (or its foreign currency equivalent), and connected cash transactions below ₹10 lakh that add up to more than ₹10 lakh in a month, are reported to FIU-IND by the 15th of the next month.",
+    "source": "PML (Maintenance of Records) Rules, 2005"
+   },
+   {
+    "category": "Reporting (PMLA)",
+    "title": "Suspicious Transaction Report (STR)",
+    "value": "Within 7 days",
+    "detail": "Filed with FIU-IND within 7 working days of concluding that a transaction is suspicious. There is no minimum amount. Never alert (tip off) the customer.",
+    "source": "PML (Maintenance of Records) Rules, 2005"
+   },
+   {
+    "category": "Reporting (PMLA)",
+    "title": "Counterfeit Currency Report (CCR)",
+    "value": "By the 15th of next month",
+    "detail": "All cash transactions where forged or counterfeit notes were used as genuine are reported to FIU-IND.",
+    "source": "PML (Maintenance of Records) Rules, 2005"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Periodic re-KYC",
+    "value": "High 2 yrs · Medium 8 yrs · Low 10 yrs",
+    "detail": "KYC is updated at least once every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers. Low-risk customers with no change can give a self-declaration.",
+    "source": "RBI Master Direction - KYC, 2016"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Small account limits",
+    "value": "Balance ₹50,000 · Credits ₹1 lakh/yr",
+    "detail": "Small accounts (opened without full OVD): balance up to ₹50,000, total credits up to ₹1 lakh in a year, withdrawals and transfers up to ₹10,000 in a month. Valid for 12 months, extendable by 12 months.",
+    "source": "RBI Master Direction - KYC, 2016"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Inoperative account",
+    "value": "No customer transaction for 2 years",
+    "detail": "A savings or current account with no customer-induced transaction for over 2 years is treated as inoperative. Activation needs fresh KYC and must be free of charge.",
+    "source": "RBI circulars on inoperative accounts / unclaimed deposits"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Unclaimed deposits",
+    "value": "To DEA Fund after 10 years",
+    "detail": "Balances in accounts not operated for 10 years, and matured deposits unclaimed for 10 years, are transferred to RBI's Depositor Education and Awareness Fund. The customer can still claim them from the bank.",
+    "source": "Banking Regulation Act, s.26A"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Number of nominees",
+    "value": "Up to 4 for deposits",
+    "detail": "Deposit accounts can have up to 4 nominees, simultaneous or successive. Lockers and safe custody: successive nominees only.",
+    "source": "Banking Laws (Amendment) Act, 2025 - VERIFY effective date"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Deposit insurance (DICGC)",
+    "value": "₹5 lakh per depositor per bank",
+    "detail": "Covers principal plus interest, up to ₹5 lakh per depositor in each bank, across all branches and deposit types held in the same capacity.",
+    "source": "DICGC Act"
+   },
+   {
+    "category": "KYC & Accounts",
+    "title": "Cheque validity",
+    "value": "3 months",
+    "detail": "Cheques, drafts, pay orders and banker's cheques are not paid if presented more than 3 months after the date written on them.",
+    "source": "RBI circular on validity of cheques"
+   },
+   {
+    "category": "Payments",
+    "title": "RTGS minimum",
+    "value": "₹2 lakh, no maximum",
+    "detail": "RTGS is for amounts of ₹2 lakh and above and runs 24×7. NEFT has no minimum or maximum (24×7).",
+    "source": "RBI payment system guidelines"
+   },
+   {
+    "category": "Payments",
+    "title": "IMPS limit",
+    "value": "Up to ₹5 lakh",
+    "detail": "IMPS per-transaction limit set by NPCI is ₹5 lakh. Banks may set lower limits.",
+    "source": "NPCI"
+   },
+   {
+    "category": "Payments",
+    "title": "Failed transaction compensation",
+    "value": "₹100 per day of delay",
+    "detail": "If a failed ATM, UPI, IMPS, card or AEPS transaction is not reversed within the set time, the customer gets ₹100 per day of delay, without having to ask. Use the Failed Transaction tool.",
+    "source": "RBI circular dated 20.09.2019"
+   },
+   {
+    "category": "Payments",
+    "title": "Unauthorised e-transaction: customer liability",
+    "value": "Zero if reported in 3 working days",
+    "detail": "Reported within 3 working days: zero liability. 4-7 working days: limited liability (₹5,000 to ₹25,000 by account type, or the transaction value if lower). After 7 days: as per bank's board policy. Bank must give shadow credit within 10 working days.",
+    "source": "RBI circular dated 06.07.2017"
+   },
+   {
+    "category": "Loans",
+    "title": "Collateral-free agriculture loans",
+    "value": "Up to ₹2 lakh",
+    "detail": "No collateral or margin for agriculture and allied loans up to ₹2 lakh per borrower.",
+    "source": "RBI circular, December 2024 - VERIFY"
+   },
+   {
+    "category": "Loans",
+    "title": "Collateral-free MSE loans",
+    "value": "Up to ₹10 lakh",
+    "detail": "Banks must not take collateral for loans up to ₹10 lakh to micro and small enterprises.",
+    "source": "RBI Master Direction - Lending to MSME sector"
+   },
+   {
+    "category": "Loans",
+    "title": "NPA / SMA classification",
+    "value": "NPA after 90 days overdue",
+    "detail": "SMA-0: 1-30 days overdue · SMA-1: 31-60 · SMA-2: 61-90 · NPA: over 90 days. Short-duration crop loans: NPA if overdue for 2 crop seasons; long-duration crops: 1 crop season.",
+    "source": "RBI Master Circular - IRAC norms"
+   },
+   {
+    "category": "Loans",
+    "title": "Prepayment charges",
+    "value": "None on floating-rate loans to individuals",
+    "detail": "No foreclosure or prepayment charges on floating-rate term loans to individuals for non-business purposes.",
+    "source": "RBI circulars on foreclosure charges"
+   },
+   {
+    "category": "Loans",
+    "title": "Original property documents",
+    "value": "Return within 30 days of closure",
+    "detail": "Original movable / immovable property documents must be released within 30 days of full repayment. Delay attracts compensation of ₹5,000 per day.",
+    "source": "RBI circular dated 13.09.2023"
+   },
+   {
+    "category": "Lockers & Claims",
+    "title": "Locker rent in advance",
+    "value": "Up to 3 years",
+    "detail": "Banks can collect a term deposit covering 3 years' rent plus break-open charges at allotment. Bank liability for loss due to bank's negligence: up to 100 times the annual rent.",
+    "source": "RBI revised instructions on safe deposit lockers, 2021"
+   },
+   {
+    "category": "Lockers & Claims",
+    "title": "Deceased depositor claims",
+    "value": "Settle within 15 days",
+    "detail": "Claims with nomination or survivorship should be settled within 15 days of receiving the claim with required documents. Delay may attract compensation.",
+    "source": "RBI instructions on settlement of claims - VERIFY latest direction"
+   },
+   {
+    "category": "Complaints",
+    "title": "RBI Ombudsman",
+    "value": "After 30 days of complaining to the bank",
+    "detail": "A customer can approach the RBI Integrated Ombudsman (cms.rbi.org.in) if the bank does not reply within 30 days or the reply is unsatisfactory, within 1 year of the bank's reply.",
+    "source": "RBI Integrated Ombudsman Scheme, 2021"
+   }
+  ]
+ }
+}
