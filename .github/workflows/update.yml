@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '0 7 * * *'   # every day 12:30 IST (after IBJA's previous-day close and Labour Bureau releases)
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['manual.json']   # your edits publish within a minute
 
 permissions:
   contents: write
@@ -28,6 +31,8 @@ jobs:
         run: python -m unittest discover scripts -v
 
       - name: Fetch sources and update bundle
+        env:
+          MANUAL_ONLY: ${{ github.event_name == 'push' && '1' || '0' }}
         run: |
           python scripts/update.py
           cat summary.md >> "$GITHUB_STEP_SUMMARY"
@@ -37,6 +42,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add rates_bundle.json data/
+          git pull --rebase --quiet || true
           if git diff --cached --quiet; then
             echo "No changes today."
           else
@@ -61,12 +67,33 @@ jobs:
             gh issue close "$NUM" --comment "Resolved: today's update ran without problems."
           fi
 
-      - name: Yearly Budget reminder (tax slabs cannot be fetched automatically)
+      - name: Weekly circular digest (Mondays)
+        if: hashFiles('digest.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Circulars to review – week of $(TZ=Asia/Kolkata date +%d-%m-%Y)" --body-file digest.md
+
+      - name: Yearly Budget checklist (tax rules cannot be fetched automatically)
         if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "$(TZ=Asia/Kolkata date +%m-%d)" = "02-02" ]; then
-            gh issue create --title "Union Budget $(date +%Y): check income tax slabs and TDS limits" \
-              --body "The Budget may have changed income-tax slabs, the 87A rebate, standard deduction or TDS thresholds (194A, 194N). Update assets/config/rates.json in the app project and run tool/publish_rates.sh."
+            cat > budget.md <<'MD'
+          The Union Budget was presented yesterday. Changes usually take effect on 1 April. Open **manual.json** (pencil icon to edit on GitHub, also works in the GitHub phone app) and check:
+
+          - [ ] New regime slabs: `rates.incomeTax.new.slabs` (pairs of [upper limit, rate %]; `null` = no limit)
+          - [ ] New regime rebate: `rates.incomeTax.new.rebateIncomeLimit`, `rebateMax`
+          - [ ] Standard deduction: `rates.incomeTax.new.standardDeduction`, `rates.incomeTax.old.standardDeduction`
+          - [ ] Old regime slabs and limits: `rates.incomeTax.old.*` (80C, 80CCD(1B), 24(b))
+          - [ ] Employer NPS cap: `rates.incomeTax.new.employerNpsPercent`, `old.employerNpsPercent`
+          - [ ] Cess and surcharge: `rates.incomeTax.cessPercent`, `*.surcharge`
+          - [ ] Financial year label: `rates.incomeTax.fy`
+          - [ ] FD/RD TDS: `rates.deposits.tdsThresholdGeneral`, `tdsThresholdSenior`
+          - [ ] Cash withdrawal TDS (194N) and other limits: the `limits.items` list
+          - [ ] Scheme limits announced in the Budget (KCC subvention limit, MUDRA, etc.) in `products`
+
+          Save the file: it is checked and published to every phone in about a minute. Close this issue when done.
+          MD
+            gh issue create --title "Union Budget $(date +%Y): check tax slabs and TDS limits" --body-file budget.md
           fi

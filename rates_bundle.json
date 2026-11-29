@@ -1,7 +1,7 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-11-29T18:12",
+  "lastUpdated": "2026-11-29T18:29",
   "salary": {
    "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
    "daPercent": 31.33,
@@ -204,7 +204,50 @@
    "_commutationNote": "Factor by age next birthday. Fill this table from your bank's Pension Regulations commutation table. VERIFY.",
    "defaultCommutationFactor": 9.81,
    "commutationFactors": {},
-   "_drNote": "DR for pensioners retired under 12th BPS. Not automated: VERIFY with IBA circular."
+   "_drNote": "DR for pensioners retired under 12th BPS. Not automated: VERIFY with IBA circular.",
+   "drCategories": [
+    {
+     "part": "Part I",
+     "since": "01-01-1986 to 31-10-1992 / 30-06-1993",
+     "percent": 1560.43
+    },
+    {
+     "part": "Part II",
+     "since": "01-11-1992 / 01-07-1993",
+     "percent": 767.2
+    },
+    {
+     "part": "Part III",
+     "since": "01-04-1998",
+     "percent": 493.92
+    },
+    {
+     "part": "Part IV",
+     "since": "01-11-2002",
+     "percent": 343.26
+    },
+    {
+     "part": "Part V",
+     "since": "01-11-2007",
+     "percent": 265.5
+    },
+    {
+     "part": "Part VI",
+     "since": "01-11-2012",
+     "percent": 136.9
+    },
+    {
+     "part": "Part VII",
+     "since": "01-11-2017",
+     "percent": 62.37
+    },
+    {
+     "part": "Part VIII",
+     "since": "01-11-2022",
+     "percent": 27.83
+    }
+   ],
+   "drPeriod": "Aug 2026 – Jan 2027"
   },
   "deposits": {
    "tdsRatePercent": 10,

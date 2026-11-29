@@ -53,3 +53,45 @@ class DaFormula(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PensionerDr(unittest.TestCase):
+    """Must reproduce the IBA DR orders exactly."""
+    cpi = DaFormula.cpi
+
+    def test_aug_2026_order(self):  # IBA CIR/HR&IR/77/D/2026-27/3436 dated 03.08.2026
+        r = {c['part']: c['percent'] for c in u.dr_rates(dt.date(2026, 8, 1), self.cpi)}
+        self.assertEqual(r, {'Part I': 1560.43, 'Part II': 767.2, 'Part III': 493.92, 'Part IV': 343.26,
+                             'Part V': 265.5, 'Part VI': 136.9, 'Part VII': 62.37, 'Part VIII': 27.83})
+
+    def test_feb_2026_order(self):  # IBA CIR/HR&IR/76/D/2025-26/2911 dated 06.02.2026
+        r = {c['part']: c['percent'] for c in u.dr_rates(dt.date(2026, 2, 1), self.cpi)}
+        self.assertEqual(r, {'Part I': 1528.94, 'Part II': 750.75, 'Part III': 482.64, 'Part IV': 334.8,
+                             'Part V': 258.45, 'Part VI': 132.2, 'Part VII': 59.08, 'Part VIII': 25.0})
+
+    def test_periods(self):
+        self.assertEqual(u.dr_period_start(dt.date(2027, 1, 31)), dt.date(2026, 8, 1))
+        self.assertEqual(u.dr_period_start(dt.date(2027, 7, 31)), dt.date(2027, 2, 1))
+        self.assertEqual(u.dr_label(dt.date(2026, 8, 1)), 'Aug 2026 – Jan 2027')
+
+
+class Manual(unittest.TestCase):
+    def test_merge_patch(self):
+        t = {'a': {'b': 1, 'c': [1, 2]}, 'd': 4}
+        self.assertEqual(u.merge_patch(t, {'_help': 'x', 'a': {'b': 2, 'c': [9]}, 'd': None}),
+                         {'a': {'b': 2, 'c': [9]}})
+
+    def test_validation_rejects_text_for_number(self):
+        b = u.load(u.BUNDLE, None)
+        u.validate_bundle(b)  # live bundle is valid
+        b['rates']['salary']['daPercent'] = '31.33'
+        with self.assertRaises(ValueError):
+            u.validate_bundle(b)
+
+
+class Watcher(unittest.TestCase):
+    def test_feed_parse(self):
+        items = u.parse_feed((FX / 'rbi_notifications.xml').read_text())
+        self.assertTrue(items)
+        self.assertTrue(items[0]['title'] and items[0]['link'].startswith('https://'))
+        self.assertNotIn('CDATA', items[0]['title'])

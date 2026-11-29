@@ -33,6 +33,10 @@ ROOT = Path(__file__).resolve().parent.parent
 BUNDLE = ROOT / 'rates_bundle.json'
 CPI_FILE = ROOT / 'data' / 'cpi_iw.json'
 GOLD_FILE = ROOT / 'data' / 'gold_916_pm.json'
+MANUAL = ROOT / 'manual.json'
+WATCH_STATE = ROOT / 'data' / 'watch_seen.json'
+WATCH_PENDING = ROOT / 'data' / 'watch_pending.json'
+DIGEST = ROOT / 'digest.md'
 PROBLEMS = ROOT / 'problems.md'
 SUMMARY = ROOT / 'summary.md'
 
@@ -230,6 +234,70 @@ def update_da(rates: dict, today: dt.date) -> None:
     notes.append(f'DA {new}% ({current["period"]})' + (f'; next quarter {nr[1]}%' if nr else ''))
 
 
+
+# ------------------------------------------------------- Pensioner DR
+# IBA orders (Feb–Jul and Aug–Jan) under Regulation 37, Bank Employees' Pension Regulations 1995.
+# Parts I–VII: slabs of 4 points of the CPI-IW 1960 series over a base index, × % per slab,
+#              decimals beyond the 2nd ignored. Part VIII: points over 123.03 (2016 series).
+CPI_1960_FACTOR = 2.88 * 4.63 * 4.93   # linking factors 2016→2001→1982→1960
+DR_PARTS = [  # label, retired on or after, base (1960 series), % per slab
+    ('Part I', '01-01-1986 to 31-10-1992 / 30-06-1993', 600, 0.67),
+    ('Part II', '01-11-1992 / 01-07-1993', 1148, 0.35),
+    ('Part III', '01-04-1998', 1684, 0.24),
+    ('Part IV', '01-11-2002', 2288, 0.18),
+    ('Part V', '01-11-2007', 2836, 0.15),
+    ('Part VI', '01-11-2012', 4440, 0.10),
+    ('Part VII', '01-11-2017', 6352, 0.07),
+]
+DR_MAX_REL_MOVE = 0.10
+
+
+def dr_period_start(d: dt.date) -> dt.date:
+    """DR periods: 1 Feb – 31 Jul and 1 Aug – 31 Jan."""
+    if 2 <= d.month <= 7:
+        return dt.date(d.year, 2, 1)
+    return dt.date(d.year if d.month >= 8 else d.year - 1, 8, 1)
+
+
+def dr_rates(period: dt.date, cpi: dict[str, float]) -> list[dict] | None:
+    months = cpi_months_for(period)  # same CPI quarter as the Feb / Aug DA
+    if not all(m in cpi for m in months):
+        return None
+    avg2016 = math.floor(sum(cpi[m] for m in months) / 3 * 100 + 1e-9) / 100
+    avg1960 = math.floor(sum(round(cpi[m] * CPI_1960_FACTOR, 2) for m in months) / 3 * 100 + 1e-9) / 100
+    out = []
+    for part, since, base, per in DR_PARTS:
+        slabs = math.floor((avg1960 - base) / 4)
+        out.append({'part': part, 'since': since, 'percent': round(slabs * per, 2), 'slabs': slabs})
+    out.append({'part': 'Part VIII', 'since': '01-11-2022', 'percent': round(avg2016 - DA_LINK_POINT, 2),
+                'points': round(avg2016 - DA_LINK_POINT, 2)})
+    return out
+
+
+def dr_label(p: dt.date) -> str:
+    end = add_months(p, 5)
+    return f'{MONTHS[p.month - 1]} {p.year} – {MONTHS[end.month - 1]} {end.year}'
+
+
+def update_dr(rates: dict, today: dt.date) -> None:
+    cpi = load(CPI_FILE, {})
+    period = dr_period_start(today)
+    new = dr_rates(period, cpi)
+    if new is None:
+        problems.append(f'Pensioner DR for {dr_label(period)}: CPI-IW months {cpi_months_for(period)} not all available.')
+        return
+    ret = rates['retirement']
+    old = {c['part']: c['percent'] for c in ret.get('drCategories', [])}
+    for c in new:
+        o = old.get(c['part'])
+        if o and abs(c['percent'] - o) > max(6.0, o * DR_MAX_REL_MOVE):
+            problems.append(f'Pensioner DR {c["part"]} would change {o}% -> {c["percent"]}%; not published, please check.')
+            return
+    ret['drCategories'] = [{'part': c['part'], 'since': c['since'], 'percent': c['percent']} for c in new]
+    ret['drPeriod'] = dr_label(period)
+    ret['drPercent'] = new[-1]['percent']  # default: retired on or after 01-11-2022
+    notes.append(f'Pensioner DR {dr_label(period)}: ' + ', '.join(f'{c["part"]} {c["percent"]}%' for c in new))
+
 # ------------------------------------------------------------------- Gold
 
 def parse_gold_pm(h: str) -> dict[str, int]:
@@ -339,6 +407,159 @@ def update_post_office(rates: dict, today: dt.date) -> None:
         notes.append(f'Post office rates {po["period"]}')
 
 
+
+# --------------------------------------------------- Manual overrides
+def merge_patch(target, patch):
+    """RFC 7386 JSON merge patch: objects merge, everything else replaces, null deletes."""
+    if not isinstance(patch, dict):
+        return patch
+    if not isinstance(target, dict):
+        target = {}
+    for k, v in patch.items():
+        if k.startswith('_'):
+            continue  # help text in manual.json
+        if v is None:
+            target.pop(k, None)
+        else:
+            target[k] = merge_patch(target.get(k), v)
+    return target
+
+
+def apply_manual(bundle: dict) -> None:
+    if not MANUAL.exists():
+        return
+    try:
+        patch = json.loads(MANUAL.read_text())
+    except json.JSONDecodeError as e:
+        problems.append(f'manual.json is not valid JSON (line {e.lineno}, column {e.colno}: {e.msg}). '
+                        'Your last edit was NOT published; fix the file and it will publish automatically.')
+        raise
+    for section in ('rates', 'products', 'limits'):
+        if section in patch:
+            bundle[section] = merge_patch(bundle.get(section, {}), patch[section])
+
+
+def _num(x, path):
+    if not isinstance(x, (int, float)) or isinstance(x, bool):
+        raise ValueError(f'{path} must be a number, got {x!r}')
+    return x
+
+
+def validate_bundle(b: dict) -> None:
+    """Mirror of AppConfig.validate() in the app: a bundle the app would reject must never be published."""
+    r, p, lim = b['rates'], b['products'], b['limits']
+    assert isinstance(r['lastUpdated'], str)
+    sal = r['salary']
+    for k in ('daPercent', 'npsEmployeePercent', 'npsEmployerPercent', 'pfPercent', 'defaultProfessionalTax'):
+        _num(sal[k], f'salary.{k}')
+    assert isinstance(sal['daPeriod'], str) and isinstance(sal['daHistory'], list)
+    assert sal['hraPercent'] and all(_num(v, 'salary.hraPercent') >= 0 for v in sal['hraPercent'].values())
+    assert sal['scales']
+    for sc in sal['scales']:
+        _num(sc['start'], 'scale.start'); _num(sc['specialAllowancePercent'], 'scale.SA')
+        for seg in sc['segments']:
+            _num(seg[0], 'scale.segment'); _num(seg[1], 'scale.segment')
+    ret = r['retirement']
+    for k in ('retirementAge', 'gratuityCap', 'pensionQualifyingYearsForFull', 'pensionMinQualifyingYears',
+              'pensionPercentOfAvgPay', 'familyPensionPercent', 'drPercent', 'defaultCommutationFactor'):
+        _num(ret[k], f'retirement.{k}')
+    dep = r['deposits']
+    for k in ('tdsRatePercent', 'tdsRateNoPanPercent', 'tdsThresholdGeneral', 'tdsThresholdSenior', 'defaultFdRate', 'seniorExtraPercent'):
+        _num(dep[k], f'deposits.{k}')
+    for sid in ('td1', 'td2', 'td3', 'td5', 'rd', 'mis', 'scss', 'ppf', 'ssy', 'nsc', 'kvp'):
+        sch = r['postOffice']['schemes'][sid]
+        assert isinstance(sch['name'], str)
+        _num(sch['rate'], f'postOffice.{sid}.rate')
+    g = r['goldLoan']
+    assert g['ltvTiers']
+    for t in g['ltvTiers']:
+        _num(t['ltvPercent'], 'goldLoan.ltvTiers')
+    _num(g['defaultRate22k'], 'goldLoan.defaultRate22k'); _num(g['defaultInterestRate'], 'goldLoan.defaultInterestRate')
+    assert r['denominations']
+    for k in ('npa', 'pmegp', 'tat', 'noteRefund', 'leave', 'lfc', 'incomeTax', 'housingLtv'):
+        assert isinstance(r[k], dict), f'missing {k}'
+    it = r['incomeTax']
+    for regime in ('new', 'old'):
+        _num(it[regime]['standardDeduction'], f'incomeTax.{regime}.standardDeduction')
+    assert isinstance(r['branchTargets'], list)
+    assert p['products'] and all(isinstance(x['title'], str) for x in p['products'])
+    assert lim['items'] and isinstance(lim['lastUpdated'], str)
+
+
+# ---------------------------------------------------- Circular watcher
+WATCH_FEEDS = {
+    'RBI notification': 'https://rbi.org.in/notifications_rss.xml',
+    'RBI press release': 'https://rbi.org.in/pressreleases_rss.xml',
+    'AIBEA': 'https://aibea.in/feed/',
+}
+WATCH_RULES = [  # (regex on title + description, app area to check)
+    (r'know your customer|\bkyc\b', 'KYC rules (RBI & Tax Limits) and account cards'),
+    (r'gold|silver collateral', 'Gold loan LTV tiers and gold loan card'),
+    (r'kisan|\bkcc\b|agricultur|crop|interest subvention', 'KCC card and agri limits'),
+    (r'msme|micro and small|micro, small|mudra', 'MUDRA card and MSE limits'),
+    (r'deposit|dicgc|unclaimed|inoperative|nominat', 'Deposit rules, FD/RD, nomination'),
+    (r'locker|safe deposit|safe custody', 'Locker rules'),
+    (r'ombudsman|grievance|compensation|turn ?around|failed transaction|unauthori[sz]ed|fraud|mule', 'Failed txn & fraud tool, complaint rules'),
+    (r'\brtgs\b|\bneft\b|\bimps\b|\bupi\b|payment system', 'Payment limits'),
+    (r'housing|home loan|loan[- ]to[- ]value', 'Housing LTV / loan eligibility'),
+    (r'prepayment|foreclosure|floating rate|equated monthly|\bemi\b|interest rate reset', 'Rate change and prepayment tools'),
+    (r'asset classification|non-performing|provisioning|\birac\b|special mention', 'NPA & provisioning tool'),
+    (r'policy repo|monetary policy statement|repo rate', 'Repo-linked loan rates (EMI, rate change)'),
+    (r'banknote|bank note|soiled|mutilated|note refund|counterfeit|coin', 'Note refund and counter rules'),
+    (r'deceased|claim settlement', 'Deceased claim rule'),
+    (r'regional rural bank', 'RRB-specific directions'),
+    (r'bipartite|wage revision|salary revision|pay scale|special allowance|house rent|joint note|dearness relief|pension|\bpli\b', 'Pay scales / HRA / pension (manual.json)'),
+]
+WATCH_SKIP = r'auction|treasury bill|state government securities|government securities|money market|variable rate|\bvrr\b|\bvrrr\b|monetary penalty|imposes|penalty on|section 35a|cancels the certificate|lending operations|reserve money|weekly statistical'
+
+
+def parse_feed(xml: str) -> list[dict]:
+    items = []
+    for it in re.findall(r'<item>(.*?)</item>', xml, re.S):
+        def tag(n):
+            m = re.search(rf'<{n}>(.*?)</{n}>', it, re.S)
+            v = m.group(1) if m else ''
+            v = re.sub(r'^<!\[CDATA\[|\]\]>$', '', v.strip())
+            return html.unescape(re.sub(r'<[^>]+>', ' ', v)).strip()
+        items.append({'title': re.sub(r'\s+', ' ', tag('title')), 'link': tag('link'), 'date': tag('pubDate'),
+                      'text': re.sub(r'\s+', ' ', tag('description'))[:2000]})
+    return items
+
+
+def watch_circulars(today: dt.date) -> None:
+    seen = set(load(WATCH_STATE, []))
+    first_run = not seen
+    pending = load(WATCH_PENDING, [])
+    for source, url in WATCH_FEEDS.items():
+        try:
+            items = parse_feed(fetch(url))
+        except Exception as e:  # noqa: BLE001
+            notes.append(f'Circular feed {source} unavailable today ({e}).')
+            continue
+        for it in items:
+            key = it['link'] or it['title']
+            if key in seen:
+                continue
+            seen.add(key)
+            if first_run:
+                continue  # start watching from now; don't flood with old items
+            hay = f"{it['title']} {it['text']}".lower()
+            if re.search(WATCH_SKIP, it['title'].lower()):
+                continue
+            areas = [area for rx, area in WATCH_RULES if re.search(rx, hay)]
+            if areas:
+                pending.append({'source': source, 'title': it['title'], 'link': it['link'], 'date': it['date'],
+                                'areas': sorted(set(areas))})
+    save(WATCH_STATE, sorted(seen)[-3000:])
+    if pending and (today.weekday() == 0 or os.environ.get('DIGEST_NOW')):
+        lines = [f'New circulars from the past week that may affect the app. Check each one; if a value changed, '
+                 f'edit `manual.json` here (it publishes automatically).', '']
+        for p in pending:
+            lines.append(f"- **{p['title']}** ({p['source']}, {p['date']})  \n  {p['link']}  \n  Check: {'; '.join(p['areas'])}")
+        DIGEST.write_text('\n'.join(lines) + '\n')
+        pending = []
+    save(WATCH_PENDING, pending)
+
 # ------------------------------------------------------------------- main
 
 def main() -> int:
@@ -347,19 +568,39 @@ def main() -> int:
     if not bundle or 'rates' not in bundle:
         print('rates_bundle.json missing or broken', file=sys.stderr)
         return 1
+    original = json.dumps(bundle, sort_keys=True)
     rates = bundle['rates']
-    before = json.dumps(rates, sort_keys=True)
+    automatic = os.environ.get('MANUAL_ONLY') != '1'
 
-    for step in (update_da, update_gold, update_post_office):
-        try:
-            step(rates, today)
-        except Exception as e:  # noqa: BLE001 – one source must never block the others
-            problems.append(f'{step.__name__} crashed: {e!r}')
+    if automatic:
+        for step in (update_da, update_dr, update_gold, update_post_office):
+            try:
+                step(rates, today)
+            except Exception as e:  # noqa: BLE001 – one source must never block the others
+                problems.append(f'{step.__name__} crashed: {e!r}')
 
-    changed = json.dumps(rates, sort_keys=True) != before
+    candidate = json.loads(json.dumps(bundle))
+    try:
+        apply_manual(candidate)
+        validate_bundle(candidate)
+        bundle = candidate
+    except json.JSONDecodeError:
+        pass  # already reported; publish automatic values without the broken manual edit
+    except Exception as e:  # noqa: BLE001
+        problems.append(f'manual.json makes the rates invalid ({e}). Your last edit was NOT published; '
+                        'the app keeps working with the previous values.')
+        validate_bundle(bundle)  # automatic part must still be valid
+
+    changed = json.dumps(bundle, sort_keys=True) != original
     if changed:
-        rates['lastUpdated'] = dt.datetime.now(IST).strftime('%Y-%m-%dT%H:%M')
+        bundle['rates']['lastUpdated'] = dt.datetime.now(IST).strftime('%Y-%m-%dT%H:%M')
         save(BUNDLE, bundle)
+
+    if automatic:
+        try:
+            watch_circulars(today)
+        except Exception as e:  # noqa: BLE001
+            notes.append(f'Circular watcher failed: {e!r}')
 
     SUMMARY.write_text('\n'.join(['## Rates update ' + today.isoformat(),
                                   f'Bundle changed: **{changed}**', ''] + [f'- {n}' for n in notes]
