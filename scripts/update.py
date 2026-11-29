@@ -26,6 +26,7 @@ import subprocess
 import sys
 import urllib.error
 import urllib.parse
+import http.cookiejar
 import urllib.request
 from pathlib import Path
 
@@ -408,6 +409,95 @@ def update_post_office(rates: dict, today: dt.date) -> None:
 
 
 
+
+# ------------------------------------------------------ Bank holidays (RBI)
+RBI_HOLIDAY_URL = 'https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx'
+RBI_OFFICE_STATE = {
+    'Agartala': 'Tripura', 'Ahmedabad': 'Gujarat', 'Aizawl': 'Mizoram', 'Belapur': 'Maharashtra (Navi Mumbai)',
+    'Bengaluru': 'Karnataka', 'Bhopal': 'Madhya Pradesh', 'Bhubaneswar': 'Odisha', 'Chandigarh': 'Chandigarh, Punjab, Haryana',
+    'Chennai': 'Tamil Nadu', 'Dehradun': 'Uttarakhand', 'Gangtok': 'Sikkim', 'Guwahati': 'Assam', 'Hyderabad': 'Telangana',
+    'Imphal': 'Manipur', 'Itanagar': 'Arunachal Pradesh', 'Jaipur': 'Rajasthan', 'Jammu': 'Jammu & Kashmir (Jammu)',
+    'Kanpur': 'Uttar Pradesh (Kanpur)', 'Kochi': 'Kerala (Kochi)', 'Kohima': 'Nagaland', 'Kolkata': 'West Bengal',
+    'Lucknow': 'Uttar Pradesh', 'Mumbai': 'Maharashtra', 'Nagpur': 'Maharashtra (Nagpur)', 'New Delhi': 'Delhi',
+    'Panaji': 'Goa', 'Patna': 'Bihar', 'Raipur': 'Chhattisgarh', 'Ranchi': 'Jharkhand', 'Shillong': 'Meghalaya',
+    'Shimla': 'Himachal Pradesh', 'Srinagar': 'Jammu & Kashmir (Srinagar)', 'Thiruvananthapuram': 'Kerala',
+    'Vijayawada': 'Andhra Pradesh',
+}
+
+
+def parse_holiday_month(h: str) -> tuple[str, dict[str, list[int]], dict[int, list[str]]] | None:
+    """RBI holiday matrix for one month: (label, office -> days, day -> holiday names)."""
+    m = re.search(r'<table[^>]*class="tablebgforholiday"[^>]*>(.*?)</table>', h, re.S)
+    if not m:
+        return None
+    table = m.group(1)
+    head = re.findall(r'<th[^>]*>\s*<span[^>]*>\s*([^<]+?)\s*</span>\s*</th>', table)
+    if not head:
+        return None
+    label, days = head[0], [int(d) for d in head[1:] if d.strip().isdigit()]
+    offices: dict[str, list[int]] = {}
+    for row in re.findall(r'<tr>(.*?)</tr>', table, re.S)[1:]:
+        cells = re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)
+        if not cells:
+            continue
+        name = page_text(cells[0]).strip()
+        hits = [days[i] for i, c in enumerate(cells[1:]) if i < len(days) and '•' in c]
+        offices[name] = hits
+    names: dict[int, list[str]] = {}
+    d = re.search(r'Holiday Description(.*?)</table>', h, re.S)
+    if d:
+        for desc, day in re.findall(r'<td[^>]*>\s*([^<]+?)\s*</td>\s*<td[^>]*>\s*(\d{1,2})\s*</td>', d.group(1)):
+            names.setdefault(int(day), []).append(html.unescape(desc).strip())
+    return label, offices, names
+
+
+def fetch_holiday_month(year: int, month: int) -> str:
+    cj = http.cookiejar.CookieJar()
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+    page = op.open(urllib.request.Request(RBI_HOLIDAY_URL, headers={'User-Agent': UA}), timeout=60).read().decode('utf-8', 'ignore')
+    form = {k: html.unescape(v) for k, v in re.findall(r'<input[^>]*type="hidden"[^>]*name="([^"]+)"[^>]*value="([^"]*)"', page)}
+    form.update({'drRegionalOffice': '0', 'drMonth': str(month), 'drYear': str(year), 'btnGo': 'GO'})
+    req = urllib.request.Request(RBI_HOLIDAY_URL, data=urllib.parse.urlencode(form).encode(),
+                                 headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded', 'Referer': RBI_HOLIDAY_URL})
+    return op.open(req, timeout=60).read().decode('utf-8', 'ignore')
+
+
+def update_holidays(rates: dict, today: dt.date) -> None:
+    current = rates.get('holidays') or {}
+    if current.get('updated') and (today - dt.date.fromisoformat(current['updated'])).days < 7 and not os.environ.get('HOLIDAYS_NOW'):
+        return  # weekly is enough
+    per_office: dict[str, list[list[str]]] = {}
+    months_ok = 0
+    start = dt.date(today.year, 1, 1)
+    for k in range(12 + today.month):  # Jan of this year to 12 months ahead
+        mdate = add_months(start, k)
+        try:
+            parsed = parse_holiday_month(fetch_holiday_month(mdate.year, mdate.month))
+        except Exception as e:  # noqa: BLE001
+            if mdate <= today:
+                problems.append(f'RBI holidays {mdate:%b %Y} could not be read: {e}')
+            continue
+        if not parsed:
+            continue  # not published yet
+        label, offices, names = parsed
+        if not label.startswith(MONTHS[mdate.month - 1]):
+            continue  # RBI returned a different month (future month not yet published)
+        months_ok += 1
+        for office, days in offices.items():
+            for d in days:
+                per_office.setdefault(office, []).append(
+                    [dt.date(mdate.year, mdate.month, d).isoformat(), ' / '.join(dict.fromkeys(names.get(d, ['Bank holiday'])))])
+    if months_ok < 3 or len(per_office) < 20:
+        problems.append(f'RBI holiday list looks incomplete ({months_ok} months, {len(per_office)} offices); keeping the previous list.')
+        return
+    rates['holidays'] = {
+        '_source': 'RBI holiday matrix (Negotiable Instruments Act holidays) by RBI regional office.',
+        'updated': today.isoformat(),
+        'states': {o: RBI_OFFICE_STATE.get(o, o) for o in sorted(per_office)},
+        'offices': {o: sorted(v) for o, v in sorted(per_office.items())},
+    }
+    notes.append(f'Bank holidays: {months_ok} months, {len(per_office)} RBI offices')
+
 # --------------------------------------------------- Manual overrides
 def merge_patch(target, patch):
     """RFC 7386 JSON merge patch: objects merge, everything else replaces, null deletes."""
@@ -573,7 +663,7 @@ def main() -> int:
     automatic = os.environ.get('MANUAL_ONLY') != '1'
 
     if automatic:
-        for step in (update_da, update_dr, update_gold, update_post_office):
+        for step in (update_da, update_dr, update_gold, update_post_office, update_holidays):
             try:
                 step(rates, today)
             except Exception as e:  # noqa: BLE001 – one source must never block the others

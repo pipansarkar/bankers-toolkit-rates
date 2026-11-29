@@ -1,7 +1,7 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-11-29T18:29",
+  "lastUpdated": "2026-11-29T18:56",
   "salary": {
    "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
    "daPercent": 31.33,
@@ -674,7 +674,2901 @@
     }
    ]
   },
-  "defaultFoirPercent": 50
+  "defaultFoirPercent": 50,
+  "holidays": {
+   "_source": "RBI holiday matrix (Negotiable Instruments Act holidays) by RBI regional office.",
+   "updated": "2026-11-29",
+   "states": {
+    "Agartala": "Tripura",
+    "Ahmedabad": "Gujarat",
+    "Aizawl": "Mizoram",
+    "Belapur": "Maharashtra (Navi Mumbai)",
+    "Bengaluru": "Karnataka",
+    "Bhopal": "Madhya Pradesh",
+    "Bhubaneswar": "Odisha",
+    "Chandigarh": "Chandigarh, Punjab, Haryana",
+    "Chennai": "Tamil Nadu",
+    "Dehradun": "Uttarakhand",
+    "Gangtok": "Sikkim",
+    "Guwahati": "Assam",
+    "Hyderabad": "Telangana",
+    "Imphal": "Manipur",
+    "Itanagar": "Arunachal Pradesh",
+    "Jaipur": "Rajasthan",
+    "Jammu": "Jammu & Kashmir (Jammu)",
+    "Kanpur": "Uttar Pradesh (Kanpur)",
+    "Kochi": "Kerala (Kochi)",
+    "Kohima": "Nagaland",
+    "Kolkata": "West Bengal",
+    "Lucknow": "Uttar Pradesh",
+    "Mumbai": "Maharashtra",
+    "Nagpur": "Maharashtra (Nagpur)",
+    "New Delhi": "Delhi",
+    "Panaji": "Goa",
+    "Patna": "Bihar",
+    "Raipur": "Chhattisgarh",
+    "Ranchi": "Jharkhand",
+    "Shillong": "Meghalaya",
+    "Shimla": "Himachal Pradesh",
+    "Srinagar": "Jammu & Kashmir (Srinagar)",
+    "Thiruvananthapuram": "Kerala",
+    "Vijayawada": "Andhra Pradesh"
+   },
+   "offices": {
+    "Agartala": [
+     [
+      "2026-01-23",
+      "Birthday of Netaji Subhas Chandra Bose/Saraswati Puja (Shree Panchami)/Vir Surendrasai Jayanti/Basanta Panchami"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-04-21",
+      "Garia Puja/General Election to Aizawl Municipal Corporation, 2026"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-26",
+      "Birthday of Kazi Nazrul Islam"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-07-22",
+      "Kharchi Puja"
+     ],
+     [
+      "2026-08-04",
+      "Ker Puja"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-19",
+      "Birthday of Maharaja Bir Bikram Kishore Manikya Bahadur"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-17",
+      "Maha Saptami"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Ahmedabad": [
+     [
+      "2026-01-14",
+      "Makar Sankranti/Magh Bihu"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-15",
+      "Samvatsari (Chaturthi Paksha)/Nuakhai/Ganesh Chaturthi (2nd Day)"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-31",
+      "Sardar Vallabhbhai Patel's Birthday"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Aizawl": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-02",
+      "New Year Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-20",
+      "State Day/Statehood Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-13",
+      "Chapchar Kut/Jumat-ul-Vida"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-21",
+      "Garia Puja/General Election to Aizawl Municipal Corporation, 2026"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-15",
+      "YMA Day/Raja Sankranti"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-06-30",
+      "Remna Ni"
+     ],
+     [
+      "2026-07-06",
+      "MHIP Day/Birth Anniversary of Dr. Syama Prasad Mookerjee"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ],
+     [
+      "2026-12-31",
+      "New Year's Eve"
+     ]
+    ],
+    "Belapur": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-19",
+      "Chhatrapati Shivaji Maharaj Jayanti"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Bengaluru": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-30",
+      "Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-20",
+      "Basava Jayanti / Akshaya Tritiya"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-10",
+      "Mahalaya Amavasye"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-27",
+      "Kanakadasa Jayanthi"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Bhopal": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-03-30",
+      "Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Bhubaneswar": [
+     [
+      "2026-01-14",
+      "Makar Sankranti/Magh Bihu"
+     ],
+     [
+      "2026-01-23",
+      "Birthday of Netaji Subhas Chandra Bose/Saraswati Puja (Shree Panchami)/Vir Surendrasai Jayanti/Basanta Panchami"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-06-15",
+      "YMA Day/Raja Sankranti"
+     ],
+     [
+      "2026-07-16",
+      "Ratha Yatra/Kang (Rathajatra)/Harela"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-09-15",
+      "Samvatsari (Chaturthi Paksha)/Nuakhai/Ganesh Chaturthi (2nd Day)"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Chandigarh": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Chennai": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-16",
+      "Thiruvalluvar Day/Kanuma"
+     ],
+     [
+      "2026-01-17",
+      "Uzhavar Thirunal"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-23",
+      "General Elections to Tamil Nadu Legislative Assembly 2026"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Dehradun": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-07-16",
+      "Ratha Yatra/Kang (Rathajatra)/Harela"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-20",
+      "Igas-Bagwal"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Gangtok": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-18",
+      "Losar"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-16",
+      "State Day"
+     ],
+     [
+      "2026-07-18",
+      "Drukpa Tshe-zi"
+     ],
+     [
+      "2026-08-08",
+      "Tendong Lho Rum Faat"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-25",
+      "Indrajatra"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-10-22",
+      "Durga Puja (Dasain)"
+     ],
+     [
+      "2026-10-23",
+      "Durga Puja (Dasain)"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-12-09",
+      "Losoong / Namsoong"
+     ],
+     [
+      "2026-12-10",
+      "Losoong / Namsoong"
+     ],
+     [
+      "2026-12-11",
+      "Losoong / Namsoong"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Guwahati": [
+     [
+      "2026-01-14",
+      "Makar Sankranti/Magh Bihu"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-04-16",
+      "Bohag Bihu"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-27",
+      "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-12",
+      "Tirubhav Tithi of Srimanta Sankardeva"
+     ],
+     [
+      "2026-09-21",
+      "Janmotsav of Srimanta Sankardeva/Sree Narayana Guru Samadhi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Hyderabad": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Imphal": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-07-16",
+      "Ratha Yatra/Kang (Rathajatra)/Harela"
+     ],
+     [
+      "2026-08-13",
+      "Patriot’s Day"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Itanagar": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-14",
+      "Makar Sankranti/Magh Bihu"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-20",
+      "State Day/Statehood Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-01",
+      "Indigenous Faith Day/State Inauguration Day"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Jaipur": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-11",
+      "Elections in the jurisdiction of Jaipur Municipal Corporation"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Jammu": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-13",
+      "Chapchar Kut/Jumat-ul-Vida"
+     ],
+     [
+      "2026-03-17",
+      "Shab-I-Qadr"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-27",
+      "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-23",
+      "Birthday of Maharaja Hari Singh Ji"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Kanpur": [
+     [
+      "2026-01-03",
+      "Birthday of Hazrat Ali"
+     ],
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-02",
+      "Holika Dahan"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Kochi": [
+     [
+      "2026-01-02",
+      "New Year Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-20",
+      "Eid-Ul-Fitr (Ramzan)"
+     ],
+     [
+      "2026-04-02",
+      "Maundy Thursday"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-09",
+      "General Election to Kerala Legislative Assembly 2026"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-27",
+      "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-25",
+      "First Onam/Milad-i-Sherif (Birthday of Prophet Muhammed)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-21",
+      "Janmotsav of Srimanta Sankardeva/Sree Narayana Guru Samadhi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Kohima": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-01",
+      "Indigenous Faith Day/State Inauguration Day"
+     ],
+     [
+      "2026-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ],
+     [
+      "2026-12-26",
+      "Christmas"
+     ]
+    ],
+    "Kolkata": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-12",
+      "Birth Day of Swami Vivekananda"
+     ],
+     [
+      "2026-01-23",
+      "Birthday of Netaji Subhas Chandra Bose/Saraswati Puja (Shree Panchami)/Vir Surendrasai Jayanti/Basanta Panchami"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-04-29",
+      "General Elections to West Bengal Legislative Assembly 2026"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-09",
+      "Birthday of Rabindranath Tagore"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-07-06",
+      "MHIP Day/Birth Anniversary of Dr. Syama Prasad Mookerjee"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-10",
+      "Mahalaya Amavasye"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Lucknow": [
+     [
+      "2026-01-03",
+      "Birthday of Hazrat Ali"
+     ],
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-02",
+      "Holika Dahan"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Mumbai": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-19",
+      "Chhatrapati Shivaji Maharaj Jayanti"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Nagpur": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-19",
+      "Chhatrapati Shivaji Maharaj Jayanti"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-10",
+      "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "New Delhi": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Panaji": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-09-15",
+      "Samvatsari (Chaturthi Paksha)/Nuakhai/Ganesh Chaturthi (2nd Day)"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-12-03",
+      "Feast of St. Francis Xavier"
+     ],
+     [
+      "2026-12-19",
+      "Goa Liberation Day"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Patna": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-16",
+      "Chhath Puja/Surya Shashti Dala Chhath  (Prath Arghya)"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Raipur": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-09",
+      "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Ranchi": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-02-23",
+      "Municipal (General) Election 2026"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-03-31",
+      "Mahavir Janmakalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-22",
+      "Karma Puja"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-16",
+      "Chhath Puja/Surya Shashti Dala Chhath  (Prath Arghya)"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Shillong": [
+     [
+      "2026-01-01",
+      "New Year’s Day/Gaan-Ngai"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-13",
+      "Shad Suk Mynsiem"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-22",
+      "Rev Thomas Jones"
+     ],
+     [
+      "2026-07-09",
+      "Beh Deinkhlam"
+     ],
+     [
+      "2026-07-17",
+      "Death Anniversary of U Tirot Singh"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-18",
+      "Unitarian Anniversary Day"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-11-02",
+      "Nongkrem Dance"
+     ],
+     [
+      "2026-11-13",
+      "Wangala Festival"
+     ],
+     [
+      "2026-11-23",
+      "Seng Kut Snem"
+     ],
+     [
+      "2026-12-12",
+      "Death Anniversary of Pa Togan Nengminja Sangma"
+     ],
+     [
+      "2026-12-18",
+      "Death Anniversary of U SoSo Tham"
+     ],
+     [
+      "2026-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ],
+     [
+      "2026-12-26",
+      "Christmas"
+     ],
+     [
+      "2026-12-30",
+      "Death Anniversary of U Kiang Nangbah"
+     ]
+    ],
+    "Shimla": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-04",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra"
+     ],
+     [
+      "2026-03-26",
+      "Shree Ram Navami"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-29",
+      "Sant Guru Kabir Jayanti"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-10-29",
+      "Karva Chauth"
+     ],
+     [
+      "2026-11-11",
+      "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Srinagar": [
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-13",
+      "Chapchar Kut/Jumat-ul-Vida"
+     ],
+     [
+      "2026-03-17",
+      "Shab-I-Qadr"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-27",
+      "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-23",
+      "Birthday of Maharaja Hari Singh Ji"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-26",
+      "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday"
+     ],
+     [
+      "2026-11-24",
+      "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Thiruvananthapuram": [
+     [
+      "2026-01-02",
+      "New Year Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-20",
+      "Eid-Ul-Fitr (Ramzan)"
+     ],
+     [
+      "2026-04-02",
+      "Maundy Thursday"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-09",
+      "General Election to Kerala Legislative Assembly 2026"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-04-15",
+      "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-27",
+      "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-25",
+      "First Onam/Milad-i-Sherif (Birthday of Prophet Muhammed)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-08-28",
+      "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-21",
+      "Janmotsav of Srimanta Sankardeva/Sree Narayana Guru Samadhi"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-19",
+      "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-10-21",
+      "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ],
+    "Vijayawada": [
+     [
+      "2026-01-15",
+      "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra"
+     ],
+     [
+      "2026-01-16",
+      "Thiruvalluvar Day/Kanuma"
+     ],
+     [
+      "2026-01-26",
+      "Republic Day"
+     ],
+     [
+      "2026-03-03",
+      "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala"
+     ],
+     [
+      "2026-03-19",
+      "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra"
+     ],
+     [
+      "2026-03-21",
+      "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul"
+     ],
+     [
+      "2026-03-27",
+      "Shree Ram Navami (Chaite Dasain)"
+     ],
+     [
+      "2026-04-03",
+      "Good Friday"
+     ],
+     [
+      "2026-04-14",
+      "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi"
+     ],
+     [
+      "2026-05-01",
+      "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2026-05-28",
+      "Bakri ID (Id-Uz-Zuha)"
+     ],
+     [
+      "2026-06-26",
+      "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora"
+     ],
+     [
+      "2026-08-15",
+      "Independence Day/Parsi New Year (Shahenshahi)"
+     ],
+     [
+      "2026-08-26",
+      "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam"
+     ],
+     [
+      "2026-09-04",
+      "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2026-09-14",
+      "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika"
+     ],
+     [
+      "2026-10-02",
+      "Mahatma Gandhi Jayanti"
+     ],
+     [
+      "2026-10-20",
+      "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja"
+     ],
+     [
+      "2026-11-05",
+      "Declaration of Local Holiday to Banks in NTR district, in connection with the conduct of the 2nd Ordinary Elections to MPTCs/ZPTCs, 2026"
+     ],
+     [
+      "2026-12-25",
+      "Christmas"
+     ]
+    ]
+   }
+  }
  },
  "products": {
   "_note": "Informational product cards. Rates and limits differ by bank, so cards state rules, not bank-specific rates. VERIFY every card before release and keep 'source' and 'lastUpdated' current.",

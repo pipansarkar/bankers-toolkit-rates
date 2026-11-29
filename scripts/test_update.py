@@ -95,3 +95,12 @@ class Watcher(unittest.TestCase):
         self.assertTrue(items)
         self.assertTrue(items[0]['title'] and items[0]['link'].startswith('https://'))
         self.assertNotIn('CDATA', items[0]['title'])
+
+
+class Holidays(unittest.TestCase):
+    def test_matrix(self):
+        label, offices, names = u.parse_holiday_month((FX / 'rbi_holidays_dec2026.html').read_text())
+        self.assertEqual(label, 'December 2026')
+        self.assertEqual(offices['Panaji'], [3, 19, 25])
+        self.assertIn('Goa Liberation Day', names[19])
+        self.assertGreaterEqual(len(offices), 30)
