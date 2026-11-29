@@ -1,0 +1,72 @@
+name: Update rates
+
+on:
+  schedule:
+    - cron: '0 7 * * *'   # every day 12:30 IST (after IBJA's previous-day close and Labour Bureau releases)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-rates
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test parsers and DA formula
+        run: python -m unittest discover scripts -v
+
+      - name: Fetch sources and update bundle
+        run: |
+          python scripts/update.py
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rates_bundle.json data/
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Automatic rates update $(TZ=Asia/Kolkata date +%F)"
+            git push
+          fi
+
+      - name: Open, update or close the problem issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="Automatic rates update needs attention"
+          NUM=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -f problems.md ]; then
+            if [ -z "$NUM" ]; then
+              gh issue create --title "$TITLE" --body-file problems.md
+            else
+              LAST=$(gh issue view "$NUM" --json body,comments --jq 'if (.comments|length) > 0 then .comments[-1].body else .body end')
+              if [ "$LAST" != "$(cat problems.md)" ]; then gh issue comment "$NUM" --body-file problems.md; fi
+            fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "Resolved: today's update ran without problems."
+          fi
+
+      - name: Yearly Budget reminder (tax slabs cannot be fetched automatically)
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(TZ=Asia/Kolkata date +%m-%d)" = "02-02" ]; then
+            gh issue create --title "Union Budget $(date +%Y): check income tax slabs and TDS limits" \
+              --body "The Budget may have changed income-tax slabs, the 87A rebate, standard deduction or TDS thresholds (194A, 194N). Update assets/config/rates.json in the app project and run tool/publish_rates.sh."
+          fi

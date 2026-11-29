@@ -1,15 +1,66 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-29T18:10",
   "salary": {
-   "_source": "12th Bipartite Settlement / Joint Note dated 08.03.2024 (effective 01.11.2022). VERIFY.",
-   "daPercent": 15.97,
-   "daPeriod": "VERIFY - enter current quarter",
+   "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
+   "daPercent": 31.33,
+   "daPeriod": "Nov 2026 – Jan 2027",
    "daHistory": [
     {
-     "period": "VERIFY - add quarterly DA history from IBA circulars",
-     "percent": 15.97
+     "period": "Nov 2026 – Jan 2027",
+     "percent": 31.33,
+     "start": "2026-11-01"
+    },
+    {
+     "period": "Aug 2026 – Oct 2026",
+     "percent": 27.83,
+     "start": "2026-08-01"
+    },
+    {
+     "period": "May 2026 – Jul 2026",
+     "percent": 25.7,
+     "start": "2026-05-01"
+    },
+    {
+     "period": "Feb 2026 – Apr 2026",
+     "percent": 25.0,
+     "start": "2026-02-01"
+    },
+    {
+     "period": "Nov 2025 – Jan 2026",
+     "percent": 23.93,
+     "start": "2025-11-01"
+    },
+    {
+     "period": "Aug 2025 – Oct 2025",
+     "percent": 21.13,
+     "start": "2025-08-01"
+    },
+    {
+     "period": "May 2025 – Jul 2025",
+     "percent": 19.97,
+     "start": "2025-05-01"
+    },
+    {
+     "period": "Feb 2025 – Apr 2025",
+     "percent": 21.2,
+     "start": "2025-02-01"
+    },
+    {
+     "period": "Nov 2024 – Jan 2025",
+     "percent": 19.83,
+     "start": "2024-11-01"
+    },
+    {
+     "period": "Aug 2024 – Oct 2024",
+     "percent": 17.2,
+     "start": "2024-08-01"
+    },
+    {
+     "period": "May 2024 – Jul 2024",
+     "percent": 15.97,
+     "start": "2024-05-01"
     }
    ],
    "hraPercent": {
@@ -138,7 +189,8 @@
      ],
      "specialAllowancePercent": 16.75
     }
-   ]
+   ],
+   "daNext": null
   },
   "retirement": {
    "retirementAge": 60,
@@ -148,10 +200,11 @@
    "pensionPercentOfAvgPay": 50,
    "familyPensionPercent": 30,
    "maxCommutationFraction": 0.3333,
-   "drPercent": 15.97,
+   "drPercent": 27.83,
    "_commutationNote": "Factor by age next birthday. Fill this table from your bank's Pension Regulations commutation table. VERIFY.",
    "defaultCommutationFactor": 9.81,
-   "commutationFactors": {}
+   "commutationFactors": {},
+   "_drNote": "DR for pensioners retired under 12th BPS. Not automated: VERIFY with IBA circular."
   },
   "deposits": {
    "tdsRatePercent": 10,
@@ -163,7 +216,7 @@
   },
   "postOffice": {
    "_source": "Ministry of Finance small savings rates. VERIFY each quarter.",
-   "period": "VERIFY - current quarter",
+   "period": "valid to 31-12-2026",
    "schemes": {
     "td1": {
      "name": "Post Office TD - 1 year",
@@ -246,8 +299,10 @@
      "ltvPercent": 75
     }
    ],
-   "defaultRate22k": 9000,
-   "defaultInterestRate": 9.5
+   "defaultRate22k": 11334,
+   "defaultInterestRate": 9.5,
+   "rateNote": "IBJA 22K, 4-day average (27-11-2026); lower of previous close and 30-day average",
+   "rateDate": "2026-11-27"
   },
   "denominations": [
    500,
