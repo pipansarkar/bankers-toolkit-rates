@@ -20,7 +20,12 @@ import json
 import math
 import os
 import re
+import socket
+import ssl
+import subprocess
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -53,9 +58,42 @@ problems: list[str] = []
 notes: list[str] = []
 
 
+_contexts: dict[str, ssl.SSLContext] = {}
+
+
+def _issuer_context(host: str) -> ssl.SSLContext:
+    """Some government servers do not send their intermediate certificate.
+    Browsers fetch it from the URL inside the site certificate (AIA); do the
+    same, then verify the connection normally with that intermediate added."""
+    raw = ssl.create_default_context()
+    raw.check_hostname = False
+    raw.verify_mode = ssl.CERT_NONE  # only to read the site certificate; nothing is trusted from it
+    with socket.create_connection((host, 443), timeout=30) as sock, raw.wrap_socket(sock, server_hostname=host) as tls:
+        leaf = tls.getpeercert(binary_form=True)
+    aia = subprocess.run(['openssl', 'x509', '-inform', 'DER', '-noout', '-ext', 'authorityInfoAccess'],
+                         input=leaf, capture_output=True, check=True).stdout.decode()
+    m = re.search(r'CA Issuers - URI:(\S+)', aia)
+    if not m:
+        raise ssl.SSLError(f'{host}: no issuer URL in certificate')
+    with urllib.request.urlopen(m.group(1), timeout=30) as r:
+        issuer = r.read()
+    pem = issuer.decode() if issuer.startswith(b'-----BEGIN') else ssl.DER_cert_to_PEM_cert(issuer)
+    ctx = ssl.create_default_context()
+    ctx.load_verify_locations(cadata=pem)  # intermediate must still chain to a system root
+    return ctx
+
+
 def fetch(url: str) -> str:
+    host = urllib.parse.urlparse(url).hostname or ''
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en'})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    try:
+        with urllib.request.urlopen(req, timeout=40, context=_contexts.get(host)) as r:
+            return r.read().decode('utf-8', 'ignore')
+    except urllib.error.URLError as e:
+        if not isinstance(e.reason, ssl.SSLCertVerificationError) or host in _contexts:
+            raise
+    _contexts[host] = _issuer_context(host)
+    with urllib.request.urlopen(req, timeout=40, context=_contexts[host]) as r:
         return r.read().decode('utf-8', 'ignore')
 
 
