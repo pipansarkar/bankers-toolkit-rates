@@ -1,7 +1,7 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-11-29T19:00",
+  "lastUpdated": "2026-12-02T09:30",
   "salary": {
    "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
    "daPercent": 31.33,
@@ -552,10 +552,10 @@
      "ltvPercent": 75
     }
    ],
-   "defaultRate22k": 11334,
+   "defaultRate22k": 11379,
    "defaultInterestRate": 9.5,
-   "rateNote": "IBJA 22K: lower of previous close (27-11-2026) and 4-day average; used 4-day average",
-   "rateDate": "2026-11-27"
+   "rateNote": "IBJA 22K: lower of previous close (01-12-2026) and 6-day average; used 6-day average",
+   "rateDate": "2026-12-01"
   },
   "denominations": [
    500,
