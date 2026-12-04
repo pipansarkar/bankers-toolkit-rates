@@ -55,5 +55,97 @@
   "areas": [
    "Failed txn & fraud tool, complaint rules"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+  "date": "Fri, 04 Dec 2026 17:40:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+  "date": "Fri, 04 Dec 2026 15:55:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Standing Liquidity Facility for Primary Dealers",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+  "date": "Fri, 04 Dec 2026 11:20:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Liquidity Adjustment Facility- Change in rates",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+  "date": "Fri, 04 Dec 2026 11:05:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+  "date": "Thu, 03 Dec 2026 18:35:00",
+  "areas": [
+   "MUDRA card and MSE limits"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+  "date": "Fri, 04 Dec 2026 19:20:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+  "date": "Fri, 04 Dec 2026 19:10:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+  "date": "Fri, 04 Dec 2026 17:55:00",
+  "areas": [
+   "Rate change and prepayment tools"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+  "date": "Fri, 04 Dec 2026 17:50:00",
+  "areas": [
+   "Gold loan LTV tiers and gold loan card"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+  "date": "Fri, 04 Dec 2026 17:45:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
  }
 ]
