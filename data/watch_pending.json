@@ -147,5 +147,33 @@
   "areas": [
    "Deposit rules, FD/RD, nomination"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+  "date": "Tue, 08 Dec 2026 09:15:00",
+  "areas": [
+   "Pay scales / HRA / pension (manual.json)"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+  "date": "Tue, 08 Dec 2026 16:05:00",
+  "areas": [
+   "Housing LTV / loan eligibility",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+  "date": "Mon, 07 Dec 2026 17:40:00",
+  "areas": [
+   "Gold loan LTV tiers and gold loan card"
+  ]
  }
 ]
