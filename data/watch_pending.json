@@ -175,5 +175,24 @@
   "areas": [
    "Gold loan LTV tiers and gold loan card"
   ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Second Meeting of Payments Regulatory Board",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+  "date": "Wed, 09 Dec 2026 18:30:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "Payment limits"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on December 10, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161",
+  "date": "Wed, 09 Dec 2026 17:35:00",
+  "areas": [
+   "Gold loan LTV tiers and gold loan card"
+  ]
  }
 ]
