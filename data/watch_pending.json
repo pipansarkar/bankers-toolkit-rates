@@ -194,5 +194,53 @@
   "areas": [
    "Gold loan LTV tiers and gold loan card"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+  "date": "Thu, 10 Dec 2026 18:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+  "date": "Thu, 10 Dec 2026 18:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+  "date": "Thu, 10 Dec 2026 18:25:00",
+  "areas": [
+   "Gold loan LTV tiers and gold loan card"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Final Directions on Concentration Norms of RCBs",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+  "date": "Thu, 10 Dec 2026 18:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility",
+   "KCC card and agri limits"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Developments in India’s Balance of Payments for the Month of October 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+  "date": "Thu, 10 Dec 2026 17:30:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
  }
 ]
