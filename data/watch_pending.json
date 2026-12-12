@@ -348,5 +348,78 @@
    "Failed txn & fraud tool, complaint rules",
    "RRB-specific directions"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+  "date": "Thu, 10 Dec 2026 18:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+  "date": "Thu, 10 Dec 2026 18:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+  "date": "Thu, 10 Dec 2026 15:40:00",
+  "areas": [
+   "Pay scales / HRA / pension (manual.json)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+  "date": "Tue, 08 Dec 2026 09:15:00",
+  "areas": [
+   "Pay scales / HRA / pension (manual.json)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+  "date": "Fri, 04 Dec 2026 17:40:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+  "date": "Fri, 04 Dec 2026 17:40:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+  "date": "Fri, 04 Dec 2026 15:55:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Standing Liquidity Facility for Primary Dealers",
+  "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+  "date": "Fri, 04 Dec 2026 11:20:00",
+  "areas": [
+   "Repo-linked loan rates (EMI, rate change)"
+  ]
  }
 ]
