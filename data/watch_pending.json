@@ -242,5 +242,111 @@
   "areas": [
    "Deposit rules, FD/RD, nomination"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+  "date": "Mon, 23 Nov 2026 17:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+  "date": "Mon, 23 Nov 2026 17:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+  "date": "Mon, 23 Nov 2026 17:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+  "date": "Mon, 23 Nov 2026 17:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
+  "date": "Wed, 11 Nov 2026 17:00:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "Payment limits",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+  "date": "Thu, 05 Nov 2026 18:20:00",
+  "areas": [
+   "Payment limits"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+  "date": "Fri, 30 Oct 2026 15:15:00",
+  "areas": [
+   "KYC rules (RBI & Tax Limits) and account cards",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 03 Entries",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+  "date": "Tue, 27 Oct 2026 17:30:00",
+  "areas": [
+   "KYC rules (RBI & Tax Limits) and account cards",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Removal of 03 Entries",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
+  "date": "Tue, 27 Oct 2026 17:25:00",
+  "areas": [
+   "KYC rules (RBI & Tax Limits) and account cards",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+  "date": "Mon, 23 Nov 2026 18:10:00",
+  "areas": [
+   "Gold loan LTV tiers and gold loan card"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI issues Draft Amendment Directions for ‘Preventive Safeguards for Electronic Banking Transactions (EBTs)’",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+  "date": "Mon, 23 Nov 2026 16:35:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "RRB-specific directions"
+  ]
  }
 ]
