@@ -71,5 +71,17 @@
   "areas": [
    "KYC rules (RBI & Tax Limits) and account cards"
   ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+  "date": "Sat, 19 Dec 2026 17:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "KCC card and agri limits",
+   "MUDRA card and MSE limits",
+   "Pay scales / HRA / pension (manual.json)"
+  ]
  }
 ]
