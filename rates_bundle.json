@@ -1,7 +1,7 @@
 {
  "rates": {
   "_note": "Bundled defaults. Later this whole file will come from Firebase Remote Config, so rates change without an app release. Every value marked VERIFY must be checked against the latest IBA / bank circular before publishing.",
-  "lastUpdated": "2026-12-19T18:27",
+  "lastUpdated": "2026-12-20T18:34",
   "salary": {
    "_source": "12th Bipartite Settlement (Joint Note 08.03.2024). DA% = quarterly average CPI-IW (2016=100) − 123.03. DA is updated automatically from Labour Bureau CPI-IW.",
    "daPercent": 31.33,
@@ -896,7 +896,7 @@
   "defaultFoirPercent": 50,
   "holidays": {
    "_source": "RBI holiday matrix (Negotiable Instruments Act holidays) by RBI regional office.",
-   "updated": "2026-12-13",
+   "updated": "2026-12-20",
    "states": {
     "Agartala": "Tripura",
     "Ahmedabad": "Gujarat",
@@ -1026,6 +1026,94 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-23",
+      "Birthday of Netaji Subhash Chandra Bose"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-11",
+      "Saraswati Puja (Sree Panchami)/Basanta Panchami"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-21",
+      "Garia Puja"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-05-26",
+      "Birthday of Kazi Nazrul Islam"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-07-27",
+      "Ker Puja"
+     ],
+     [
+      "2027-08-19",
+      "Birthday of Maharaja Bir Bikram Kishore Manikya Bahadur"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-06",
+      "Maha Saptami/Durga Puja"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-15",
+      "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Ahmedabad": [
@@ -1100,6 +1188,86 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-14",
+      "Makar Sankranti"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-08",
+      "Bhagvan Shree Parshuram Jayanti (Vaishakh sud-2)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Aizawl": [
@@ -1206,6 +1374,98 @@
      [
       "2026-12-31",
       "New Year's Eve"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-02",
+      "New Year’s Day Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2027-01-11",
+      "Missionary Day"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-20",
+      "State Day/Statehood Day/Sant Ravidas Jayanti"
+     ],
+     [
+      "2027-03-05",
+      "Chapchar Kut"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-15",
+      "YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam"
+     ],
+     [
+      "2027-06-30",
+      "Remna Ni"
+     ],
+     [
+      "2027-07-06",
+      "MHIP Day/Birthday of Dr. Syama Prasad Mookerjee"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
+     ],
+     [
+      "2027-12-27",
+      "Christmas Celebration"
+     ],
+     [
+      "2027-12-28",
+      "Christmas Celebration"
+     ],
+     [
+      "2027-12-31",
+      "New Year's Eve/Losoong / Namsoong"
      ]
     ],
     "Belapur": [
@@ -1382,6 +1642,86 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-09-29",
+      "Mahalaya Amavasye"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-15",
+      "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-11-01",
+      "Kut/Kannada Rajyosthava"
+     ],
+     [
+      "2027-11-16",
+      "Kanakadasa Jayanthi"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Bhopal": [
@@ -1542,6 +1882,90 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-14",
+      "Makar Sankranti"
+     ],
+     [
+      "2027-01-23",
+      "Birthday of Netaji Subhash Chandra Bose"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-11",
+      "Saraswati Puja (Sree Panchami)/Basanta Panchami"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-06-15",
+      "YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam"
+     ],
+     [
+      "2027-07-05",
+      "Kang (Rathajatra)/Ratha Yatra"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-15",
+      "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Chandigarh": [
@@ -1600,6 +2024,10 @@
      [
       "2026-11-24",
       "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima"
+     ],
+     [
+      "2026-12-23",
+      "Christmas Celebrations/General Election to Municipal Corporation"
      ],
      [
       "2026-12-25",
@@ -1694,6 +2122,86 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-16",
+      "Thiruvalluvar Day"
+     ],
+     [
+      "2027-01-22",
+      "Thai Poosam"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-15",
+      "YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Dehradun": [
@@ -1780,6 +2288,78 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-07-17",
+      "Death Anniversary of U Tirot Sing/Harela"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-11-10",
+      "Igas-Bagwal"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Gangtok": [
@@ -1890,6 +2470,94 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-06-18",
+      "Sant Guru Kabir Jayanti/Saga Dawa"
+     ],
+     [
+      "2027-07-13",
+      "Bhanu Jayanti"
+     ],
+     [
+      "2027-08-06",
+      "Drukpa She-Zi"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-15",
+      "Pang-Lhabsol/Sree Narayana Guru Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-11",
+      "Durga Puja (Dasain)"
+     ],
+     [
+      "2027-10-12",
+      "Durga Puja (Dasain)"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
+     ],
+     [
+      "2027-12-29",
+      "Losoong / Namsoong"
+     ],
+     [
+      "2027-12-30",
+      "Death Anniversary of U Kiang Nongbah/Losoong / Namsoong"
+     ],
+     [
+      "2027-12-31",
+      "New Year's Eve/Losoong / Namsoong"
      ]
     ],
     "Guwahati": [
@@ -1968,6 +2636,74 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-16",
+      "Bohag Bihu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-09-02",
+      "Tirubhav Tithi of Srimanta Sankardeva"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-18",
+      "Karva Chauth/Kati Bihu"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Hyderabad": [
@@ -2046,6 +2782,78 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-05",
+      "Babu Jagjivan Ram’s Birthday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-15",
+      "YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam"
+     ],
+     [
+      "2027-08-26",
+      "Sri Krishna Astami"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Imphal": [
@@ -2120,6 +2928,82 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-19",
+      "Imoinu"
+     ],
+     [
+      "2027-01-20",
+      "Gaan-Ngai"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-15",
+      "Lui-Ngai-Ni"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-07-05",
+      "Kang (Rathajatra)/Ratha Yatra"
+     ],
+     [
+      "2027-08-13",
+      "Patriot’s Day"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-11-01",
+      "Kut/Kannada Rajyosthava"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Itanagar": [
@@ -2190,6 +3074,66 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-14",
+      "Makar Sankranti"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-20",
+      "State Day/Statehood Day/Sant Ravidas Jayanti"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-01",
+      "Indigenous Faith Day/State Inauguration Day"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Jaipur": [
@@ -2256,6 +3200,74 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-30",
+      "Navratra Sthapna"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Jammu": [
@@ -2444,6 +3456,94 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-14",
+      "Makar Sankranti"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-20",
+      "State Day/Statehood Day/Sant Ravidas Jayanti"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Kochi": [
@@ -2534,6 +3634,86 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-02",
+      "New Year’s Day Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-25",
+      "Maundy Thursday"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-08-14",
+      "Milad-i-Sherif (Birthday of Prophet Muhammed)"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-08-28",
+      "Ayyan Kali Jayanthi"
+     ],
+     [
+      "2027-09-11",
+      "First Onam/Karma Puja"
+     ],
+     [
+      "2027-09-15",
+      "Pang-Lhabsol/Sree Narayana Guru Jayanthi"
+     ],
+     [
+      "2027-09-22",
+      "Sree Narayana Guru Samadhi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Kohima": [
@@ -2586,6 +3766,10 @@
       "Indigenous Faith Day/State Inauguration Day"
      ],
      [
+      "2026-12-23",
+      "Christmas Celebrations/General Election to Municipal Corporation"
+     ],
+     [
       "2026-12-24",
       "Christmas Eve"
      ],
@@ -2596,6 +3780,58 @@
      [
       "2026-12-26",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-01",
+      "Indigenous Faith Day/State Inauguration Day"
+     ],
+     [
+      "2027-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
+     ],
+     [
+      "2027-12-27",
+      "Christmas Celebration"
      ]
     ],
     "Kolkata": [
@@ -2706,6 +3942,114 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-12",
+      "Birth Day of Swami Vivekananda"
+     ],
+     [
+      "2027-01-23",
+      "Birthday of Netaji Subhash Chandra Bose"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-11",
+      "Saraswati Puja (Sree Panchami)/Basanta Panchami"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-07-06",
+      "MHIP Day/Birthday of Dr. Syama Prasad Mookerjee"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-29",
+      "Mahalaya Amavasye"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-06",
+      "Maha Saptami/Durga Puja"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-15",
+      "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-11-04",
+      "Chath Puja/Surya Shashti Dala Chhath (Sayein Arghya)"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Lucknow": [
@@ -2808,6 +4152,94 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-14",
+      "Makar Sankranti"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-20",
+      "State Day/Statehood Day/Sant Ravidas Jayanti"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-17",
+      "Raksha Bandhan/Jhulana Purnima"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-10-30",
+      "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Mumbai": [
@@ -3042,6 +4474,54 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Panaji": [
@@ -3108,6 +4588,62 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-03",
+      "Feast of St. Francis Xavier"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Patna": [
@@ -3186,6 +4722,94 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-24",
+      "Holi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-11-04",
+      "Chath Puja/Surya Shashti Dala Chhath (Sayein Arghya)"
+     ],
+     [
+      "2027-11-05",
+      "Chath Puja/Surya Shashti Dala Chhath (Prath Arghya)"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Raipur": [
@@ -3256,6 +4880,62 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-02-20",
+      "State Day/Statehood Day/Sant Ravidas Jayanti"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Ranchi": [
@@ -3346,6 +5026,98 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-09",
+      "Sarhul"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-04-19",
+      "Mahavir Janma Kalyanak/Mahavir Jayanti"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-09-11",
+      "First Onam/Karma Puja"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-11-04",
+      "Chath Puja/Surya Shashti Dala Chhath (Sayein Arghya)"
+     ],
+     [
+      "2027-11-05",
+      "Chath Puja/Surya Shashti Dala Chhath (Prath Arghya)"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Shillong": [
@@ -3448,6 +5220,82 @@
      [
       "2026-12-30",
       "Death Anniversary of U Kiang Nangbah"
+     ],
+     [
+      "2027-01-01",
+      "New Year’s Day"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-07-12",
+      "Beh Deinkhlam"
+     ],
+     [
+      "2027-07-17",
+      "Death Anniversary of U Tirot Sing/Harela"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-08",
+      "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-11-12",
+      "Wangala Festival"
+     ],
+     [
+      "2027-11-23",
+      "Seng Kut Snem"
+     ],
+     [
+      "2027-12-18",
+      "Death Anniversary of U SoSo Tham"
+     ],
+     [
+      "2027-12-24",
+      "Christmas Eve"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
+     ],
+     [
+      "2027-12-30",
+      "Death Anniversary of U Kiang Nongbah/Losoong / Namsoong"
      ]
     ],
     "Shimla": [
@@ -3526,6 +5374,66 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-23",
+      "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-05-20",
+      "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu"
+     ],
+     [
+      "2027-06-18",
+      "Sant Guru Kabir Jayanti/Saga Dawa"
+     ],
+     [
+      "2027-08-25",
+      "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-15",
+      "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima"
+     ],
+     [
+      "2027-10-18",
+      "Karva Chauth/Kati Bihu"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Srinagar": [
@@ -3702,6 +5610,86 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-02",
+      "New Year’s Day Celebration/Mannam Jayanthi"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-25",
+      "Maundy Thursday"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-01",
+      "May Day (Labour Day)"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-08-14",
+      "Milad-i-Sherif (Birthday of Prophet Muhammed)"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-08-28",
+      "Ayyan Kali Jayanthi"
+     ],
+     [
+      "2027-09-11",
+      "First Onam/Karma Puja"
+     ],
+     [
+      "2027-09-15",
+      "Pang-Lhabsol/Sree Narayana Guru Jayanthi"
+     ],
+     [
+      "2027-09-22",
+      "Sree Narayana Guru Samadhi"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-28",
+      "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ],
     "Vijayawada": [
@@ -3784,6 +5772,78 @@
      [
       "2026-12-25",
       "Christmas"
+     ],
+     [
+      "2027-01-15",
+      "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu"
+     ],
+     [
+      "2027-01-26",
+      "Republic Day"
+     ],
+     [
+      "2027-03-06",
+      "Maha Shivratri (Maha vad-13)"
+     ],
+     [
+      "2027-03-10",
+      "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan"
+     ],
+     [
+      "2027-03-22",
+      "Holi/Bihar Diwas/Holika Dahan/Dol Jatra"
+     ],
+     [
+      "2027-03-26",
+      "Good Friday"
+     ],
+     [
+      "2027-04-07",
+      "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day"
+     ],
+     [
+      "2027-04-14",
+      "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu"
+     ],
+     [
+      "2027-04-15",
+      "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu"
+     ],
+     [
+      "2027-05-17",
+      "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)"
+     ],
+     [
+      "2027-06-16",
+      "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam"
+     ],
+     [
+      "2027-08-24",
+      "Janmashtami/Sreekrishna Jayanthi"
+     ],
+     [
+      "2027-09-04",
+      "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata"
+     ],
+     [
+      "2027-10-02",
+      "Mahatma Gandhi’s Jayanti"
+     ],
+     [
+      "2027-10-07",
+      "Maha Ashtami/Dussehra/Durga Puja/Durgashtami"
+     ],
+     [
+      "2027-10-09",
+      "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja"
+     ],
+     [
+      "2027-10-29",
+      "Diwali/Dussehra (Deepavali)/Laxmi Puja"
+     ],
+     [
+      "2027-12-25",
+      "Christmas Day"
      ]
     ]
    }
