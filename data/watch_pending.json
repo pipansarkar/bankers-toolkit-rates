@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+  "date": "Tue, 22 Dec 2026 15:35:00",
+  "areas": [
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+  "date": "Tue, 22 Dec 2026 15:35:00",
+  "areas": [
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+  "date": "Tue, 22 Dec 2026 15:35:00",
+  "areas": [
+   "RRB-specific directions"
+  ]
+ }
+]
