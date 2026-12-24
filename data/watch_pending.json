@@ -25,5 +25,42 @@
   "areas": [
    "RRB-specific directions"
   ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+  "date": "Thu, 24 Dec 2026 16:50:00",
+  "areas": [
+   "Payment limits"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+  "date": "Thu, 24 Dec 2026 16:50:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "Payment limits"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+  "date": "Thu, 24 Dec 2026 16:50:00",
+  "areas": [
+   "Payment limits"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI Bulletin – December 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+  "date": "Thu, 24 Dec 2026 18:20:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
  }
 ]
