@@ -1,1 +1,105 @@
-[]
+[
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Government Sponsored Schemes - Implementation",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+  "date": "Tue, 29 Dec 2026 16:05:00",
+  "areas": [
+   "Housing LTV / loan eligibility",
+   "KCC card and agri limits",
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI notification",
+  "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+  "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+  "date": "Tue, 29 Dec 2026 14:40:00",
+  "areas": [
+   "Failed txn & fraud tool, complaint rules"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+  "date": "Tue, 29 Dec 2026 17:10:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination",
+   "Housing LTV / loan eligibility"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+  "date": "Tue, 29 Dec 2026 16:25:00",
+  "areas": [
+   "RRB-specific directions"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "Government Sponsored Schemes – Implementation",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+  "date": "Tue, 29 Dec 2026 16:05:00",
+  "areas": [
+   "KCC card and agri limits"
+  ]
+ },
+ {
+  "source": "RBI press release",
+  "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+  "date": "Tue, 29 Dec 2026 16:00:00",
+  "areas": [
+   "Deposit rules, FD/RD, nomination"
+  ]
+ }
+]
